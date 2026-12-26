@@ -3,6 +3,9 @@ pagetitle: "Nakul Wewhare | Vampire bat communication"
 description: "Nakul Wewhare studies what vampire bat call sequences communicate by combining sound localization, individual behaviour tracking and sequence models at Princeton University."
 page-layout: full
 toc: false
+include-in-header:
+  - text: |
+      <meta name="google-site-verification" content="2HYULKPc5705PiaprtiaIen8leYN8FChYI1n4Zkz0-E" />
 ---
 
 ::::: {.phd-home}
