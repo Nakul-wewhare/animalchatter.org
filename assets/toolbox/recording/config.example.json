@@ -1,0 +1,9 @@
+{
+  "flir_video": "flir.mkv",
+  "avisoft_wav": "original.wav",
+  "soundcam_h5": "analysis.h5",
+  "frame_to_audio": "frame_to_audio.csv",
+  "cue_offsets": "cues.example.json",
+  "start_flir_s": 20,
+  "end_flir_s": 30
+}

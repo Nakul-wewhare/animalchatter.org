@@ -1,0 +1,43 @@
+{
+  "audio": {
+    "available": true,
+    "pairs": [
+      {
+        "group": 1,
+        "pulse": 1,
+        "reference_seconds": 1.0378263011245605,
+        "soundcam_seconds": 4.700268222997862
+      },
+      {
+        "group": 1,
+        "pulse": 2,
+        "reference_seconds": 1.1580112828154614,
+        "soundcam_seconds": 4.8201527247660225
+      },
+      {
+        "group": 1,
+        "pulse": 3,
+        "reference_seconds": 1.2781810706822971,
+        "soundcam_seconds": 4.939786509125143
+      },
+      {
+        "group": 2,
+        "pulse": 1,
+        "reference_seconds": 605.4467369294504,
+        "soundcam_seconds": 609.1171598833065
+      },
+      {
+        "group": 2,
+        "pulse": 2,
+        "reference_seconds": 605.5667768908464,
+        "soundcam_seconds": 609.2367026848846
+      },
+      {
+        "group": 2,
+        "pulse": 3,
+        "reference_seconds": 605.6865110351405,
+        "soundcam_seconds": 609.3568362753311
+      }
+    ]
+  }
+}

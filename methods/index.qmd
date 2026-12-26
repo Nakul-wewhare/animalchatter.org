@@ -1,63 +1,29 @@
 ---
-title: Methods
-description: "Open bioacoustics tools, practical workflows, and curated learning resources."
-page-layout: full
+title: Bioacoustics methods
+description: "Python functions, acoustic representations and reading for the analysis of animal vocal sequences."
 toc: false
 ---
 
-::: {.eyebrow}
-Methods and reproducibility
-:::
+## [Bioacoustics Toolbox](tools/)
 
-This section documents the analytical methods used across my research, including acoustic representation, vocal-sequence analysis, behavioural alignment, and reproducible project structure. It also collects software I develop and annotated resources for bioacoustics and time-series analysis.
+Download the Python functions I use to segment recordings, inspect spectrograms, measure acoustic features and explore an interactive acoustic space. Five notebooks use the same five-second [vampire bat recording](tools/#run-the-bat-example) so you can compare the results at each step.
 
-::: {.callout-note}
-**In progress.** The initial annotated resource collection is available. Method-specific overviews and individual software pages will be published after their documentation, validation examples, licences, and demonstration data are complete.
-:::
+## [Vocal sequence analysis](tools/sequences/)
 
-::: {.feature-grid}
-::: {.feature-card}
-::: {.status-badge .status-badge--developing}
-Growing collection
-:::
+Compare note repetition in Alexandrine parakeets with four sequence models, or measure how similar two marmoset call sequences are.
 
-### [Open Tools](tools/)
+## [Bat Talk recording setup](tools/recording/)
 
-Scripts, packages, and analysis utilities documented with reproducible examples, intended scope, validation evidence, known limitations, software licences, and citation guidance.
+How we record behaviour and localize vocalizations with SoundCam, FLIR and Avisoft. Includes code for checking timing and matching calls to video frames.
 
-[Open-tools status](tools/)
-:::
+## [Constructing and validating acoustic spaces](../research/themes/acoustic-spaces/)
 
-::: {.feature-card}
-::: {.status-badge .status-badge--developing}
-First collection live
-:::
+How do feature choice and dimensionality reduction affect which calls appear similar? I show how I compare representations and evaluate candidate call types.
 
-### [Learning Resources](resources/)
+## [Sequence models](../projects/contextual-embeddings-vocal-sequences.qmd)
 
-Tutorials, software, and methods papers annotated by analytical purpose, prerequisites, assumptions, and relevance to bioacoustic research.
+I use simulations to measure how errors in call classification affect the relationships that a model learns from sequences.
 
-[Annotated resources](resources/)
-:::
-:::
+## [Courses, packages and methods papers](resources/)
 
-## Documentation principles
-
-- Reproducible examples that connect a biological hypothesis to an estimand, model, and diagnostic procedure.
-- Explicit assumptions and limits on biological interpretation.
-- Small, inspectable demonstration datasets rather than sensitive locations or unreleased primary data.
-- Clear separation between exploratory visualization, descriptive analysis, predictive performance, and confirmatory inference.
-- Versioned code, software environments, and outputs sufficient to reproduce each example.
-
-::: {.collaboration-cta}
-::: {.collaboration-cta__content}
-## Building or testing a bioacoustics method?
-
-Send me a note. I enjoy comparing workflows, testing methods on new datasets, and helping turn recurring analysis problems into useful tools. The idea does not need to be fully developed before we talk about it.
-:::
-
-::: {.collaboration-cta__actions}
-[Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[Research programme](../research/){.btn .btn-outline-primary}
-:::
-:::
+A reading list covering signal analysis, animal vocal sequences and dynamic time warping.

@@ -1,0 +1,5 @@
+-r requirements.txt
+ultralytics==8.4.175
+torch>=2.6
+onnx>=1.17
+pyyaml>=6.0

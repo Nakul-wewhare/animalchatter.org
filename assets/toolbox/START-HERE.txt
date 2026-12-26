@@ -1,0 +1,40 @@
+Animal Chatter | Working examples for vampire bat recordings
+Nakul Wewhare · https://animalchatter.org/methods/tools/
+
+Unzip this folder, then open it in a terminal. Use a fresh Python environment
+(Python 3.12 or 3.13 recommended) and run:
+    python -m pip install -r workshop-requirements.txt
+    python -m jupyter lab
+Open any numbered notebook and choose Run > Run All Cells. Keep the notebook
+beside the .py files. 01-04 stand alone; 05 walks through the whole workflow.
+04 and 05 write viewer.html, candidates.html and candidates.csv in the working
+folder. They replace outputs with the same names on subsequent runs.
+
+Data: five seconds of a common vampire bat recording from Panama, mono,
+250,000 samples/second. I applied a 10 kHz high-pass filter (8th order,
+forward and backward, before trimming) and exported 16-bit PCM. Do not change
+the WAV sample rate or use phone-speaker playback for analysis.
+- notes.csv: 74 reference intervals from the annotation table. One row per
+  selection, with start_sample included and end_sample excluded, relative to
+  this excerpt. Low and high frequency bounds are in Hz. IDs are local to it.
+- detections.csv: 56 YOLO26n candidates for this particular processed file.
+  Not a validation set or an estimate of model accuracy.
+- latent.csv: Chatter encoder means for the 18 reference notes >= 5 ms long.
+
+Optional models: go to https://animalchatter.org/methods/tools/#models .
+Place chatter-encoder.onnx and/or chatter-decoder.onnx inside models/.
+To use my YOLO detector, extract its separate source ZIP into this directory
+(so that detector/detect.py exists) and put yolo26n.onnx inside detector/.
+No weights are required for the supplied examples. These models assume mono
+250 kHz recordings and their original level. See models/README.md for details.
+The YOLO source and weights are a separate Ultralytics-based AGPL-3.0 release.
+
+For your own recording, read a short mono waveform with soundfile.read,
+check the band against the sample rate and choose one channel explicitly.
+Replace notes with a table containing unique note_id, start_sample and
+end_sample. Never use the saved model outputs for other recordings.
+Use fieldkit.py as the entry point. animal_chatter.py and acoustics.py
+contain the underlying algorithms from Bioacoustics Toolbox 0.1.0.dev0.
+explorer.py builds a local interactive map including audio snippets.
+These are working research examples. Check results on your study system
+and cite the underlying methods. I welcome questions and feedback.

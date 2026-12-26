@@ -1,0 +1,70 @@
+---
+title: "Analysing vocal sequences"
+description: "Compare call sequences in common marmosets and test how well four models reproduce note repetition in Alexandrine parakeets. Download a Python notebook and annotated examples."
+toc: true
+css: ../field.css
+---
+
+[Toolbox · Independent notebook]{.phd-label}
+
+How much of the structure in a vocal sequence comes from repeating one note? In [our six-species parrot study](../../../projects/parrot-vocal-sequences.qmd), led by Arjun Mandyam Dhati, we compared observed sequences with four models. In [common marmosets](../../../projects/marmoset-vocal-convergence.qmd), we asked whether partners produced more similar call sequences after forming a pair.
+
+::: {.tool-downloads}
+[Download notebook, functions and data (.zip)](../../../assets/toolbox/sequences/sequence-analysis.zip){.btn .btn-primary download="sequence-analysis.zip"}
+[Parrot study · code and data](https://doi.org/10.5281/zenodo.24635572){.btn .btn-outline-primary}
+[Marmoset study · analysis notebook](https://github.com/Nakul-wewhare/Marmoset-phee-sequence-accodomation/blob/a557156ffc628cf80223ded3501c94dfb69b7d4b/code/script_3_sequence_spaces.ipynb){.btn .btn-outline-primary}
+:::
+
+Unzip the folder and open `sequences.ipynb` in Jupyter. You can also run `python sequence_tools.py` and `python parrot_tools.py` with Python 3.9 or later. The functions need only the standard library. Both examples start with annotated sequences, not audio.
+
+## Parrots: what follows a repeated note?
+
+The [parrot archive](https://zenodo.org/records/24635572) includes **268 observed Alexandrine parakeet sequences** of at least three symbols. Each lowercase letter labels a note type, except `q`, which marks a silent interval. We can ask two different questions: what usually follows `a`, and what follows it when the bird stops repeating it?
+
+```python
+import parrot_tools as pt
+
+parrots = pt.read_parrots()
+observed = parrots["observed"]
+steps = pt.transition_matrix(observed)
+switches = pt.transition_matrix(observed, include_repeats=False)
+print(steps["a", "a"], switches["a", "q"])
+```
+
+Of all transitions out of `a`, about **58%** lead to another `a`. Among transitions to a *different* symbol, **85%** lead to a silent interval. Neither calculation counts a sequence ending as a transition.
+
+### Can a model capture both note order and repetition?
+
+I included 1,000 simulated sequences per model from the archive. The random model draws notes independently. A first-order Markov model uses the previous note. A renewal model separates how many times a note repeats from which note comes next. A hidden Markov model generates notes from unobserved states.
+
+```python
+pairs = pt.ngram_distribution(observed, 2)
+for model in ("random", "markov", "renewal", "hmm"):
+    sample = parrots[model]
+    distance = pt.ngram_distance(pairs, pt.ngram_distribution(sample, 2))
+    run_error = pt.sse_per_note(observed, sample)["d"]
+    print(model, round(distance, 4), round(run_error, 4))
+```
+
+In this example, the first-order Markov model comes closest to the observed frequencies of adjacent pairs. The renewal model comes closest to the distribution of run lengths for note `d`. Try a different note in the notebook. This subset illustrates why we compare several metrics; see the [preprint](https://doi.org/10.1101/2025.10.24.684295) for the six-species analysis.
+
+## Marmosets: how similar are two repertoires?
+
+The example uses **58 annotated bouts from four recording sessions**. Each character represents a call type and `A` denotes a phee. I keep bouts separate so the last call of one bout never predicts the first call of the next.
+
+```python
+from sequence_tools import read_sessions, profiles, compare_sessions
+
+sessions = read_sessions()
+print(sessions["0"])
+print(profiles(sessions["0"])["transition_probability"])
+print(compare_sessions(sessions)["0", "1"])
+```
+
+In session 0, six of the nine transitions are `A → A` and three are `A → P`. The notebook compares frequencies of adjacent pairs, conditional transition probabilities, runs of two to five phees and local alignment of shared subsequences. The 24 distances in this subset match the [archived results](https://doi.org/10.5281/zenodo.24377091) to within 0.000001.
+
+## Using your own sequences
+
+Create a CSV with the columns `group_id,sequence`, one bout per row and one character per call. Use `read_sessions("my_bouts.csv")` and pass the sequences from one group to either set of functions.
+
+[Data selection, changes and attribution](../../../assets/toolbox/sequences/README.txt) · [Back to the toolbox](../index.qmd)

@@ -1,0 +1,6 @@
+numpy
+scipy
+soundfile
+h5py
+matplotlib
+opencv-python

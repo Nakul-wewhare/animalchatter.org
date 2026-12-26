@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob:">
+  <title>Pair SoundCam and FLIR landmarks</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #111a20; color: #e5eff1; }
+    body { margin: 0 auto; max-width: 1580px; padding: 20px; }
+    h1, h2, p { margin: 0 0 8px; }
+    h1 { font-size: 1.65rem; }
+    h2 { font-size: 1.15rem; }
+    fieldset { border: 1px solid #53656c; padding: 12px; margin: 12px 0; }
+    label { display: inline-block; margin: 4px 10px 4px 0; }
+    button, select, input { font: inherit; }
+    button, select { margin: 3px; padding: 4px 10px; }
+    button.primary { color: #142529; background: #9be6df; border: 1px solid #9be6df; border-radius: 4px; }
+    button:disabled { opacity: .5; }
+    .controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .images { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+    .viewport { overflow: auto; height: min(63vh, 650px); background: #070d10; border: 1px solid #53656c; }
+    .layer { position: relative; cursor: crosshair; touch-action: auto; }
+    .layer img { display: block; width: 100%; user-select: none; }
+    .marker { position: absolute; translate: -50% -50%; display: grid; place-items: center; min-width: 17px;
+      height: 17px; padding: 1px; border: 1px solid #071210; border-radius: 100%;
+      color: #061417; background: #8ef2dd; font-size: 11px; font-weight: 800; pointer-events: none; }
+    .marker.pending { background: #ffcf7d; }
+    #status { margin: 10px 0; min-height: 1.5em; color: #b9dedc; }
+    @media (max-width: 700px) { .images { grid-template-columns: 1fr; } .viewport { height: 40vh; } }
+  </style>
+</head>
+<body>
+  <h1>Pair SoundCam and FLIR landmarks</h1>
+  <p>Choose synchronized originals. Click the same fixed feature in both views, then repeat across the cage plane.</p>
+  <fieldset>
+    <legend>Add an image pair</legend>
+    <label>FLIR <input type="file" id="flir-file" accept="image/*"></label>
+    <label>SoundCam <input type="file" id="soundcam-file" accept="image/*"></label>
+    <button id="add">Add pair</button>
+  </fieldset>
+  <div class="controls">
+    <label>Pair <select id="pair"></select></label>
+    <label>Plane <input id="plane" placeholder="e.g. front cage face"></label>
+    <label>Zoom <input type="range" id="zoom" min="1" max="5" step=".25" value="1"></label>
+    <button id="undo" disabled>Undo mark</button>
+    <button class="primary" id="save" disabled>Download points JSON</button>
+  </div>
+  <p id="status" role="status" aria-live="polite">Add a pair to start.</p>
+  <div class="images">
+    <section>
+      <h2>FLIR</h2>
+      <div class="viewport"><div class="layer" id="flir-layer"></div></div>
+    </section>
+    <section>
+      <h2>SoundCam optical</h2>
+      <div class="viewport"><div class="layer" id="soundcam-layer"></div></div>
+    </section>
+  </div>
+  <script>
+    const byId = id => document.getElementById(id);
+    const cameras = ["flir", "soundcam"];
+    const pairs = [];
+    let active = 0;
+    const pending = {};
+    const status = byId("status");
+    const picker = byId("pair");
+    const zoom = byId("zoom");
+
+    async function loadImage(file) {
+      const url = URL.createObjectURL(file);
+      const image = new Image();
+      image.src = url;
+      await image.decode();
+      return { url, file: file.name, size: [image.naturalWidth, image.naturalHeight] };
+    }
+
+    function clearPending() {
+      for (const camera of cameras) delete pending[camera];
+    }
+
+    function render() {
+      const current = pairs[active];
+      if (!current) return;
+      for (const camera of cameras) {
+        const layer = byId(camera + "-layer");
+        const info = current.images[camera];
+        layer.replaceChildren();
+        layer.style.width = Number(zoom.value) * 100 + "%";
+        const image = document.createElement("img");
+        image.alt = info.file;
+        image.draggable = false;
+        image.src = info.url;
+        layer.append(image);
+        const marks = current.points.map(pair => pair[camera]);
+        if (pending[camera]) marks.push(pending[camera]);
+        for (const [index, point] of marks.entries()) {
+          const marker = document.createElement("span");
+          marker.textContent = index + 1;
+          marker.className = index === current.points.length ? "marker pending" : "marker";
+          marker.style.left = (point[0] + 0.5) / info.size[0] * 100 + "%";
+          marker.style.top = (point[1] + 0.5) / info.size[1] * 100 + "%";
+          layer.append(marker);
+        }
+      }
+      const total = pairs.reduce((count, pair) => count + pair.points.length, 0);
+      const pendingCamera = cameras.find(camera => pending[camera]);
+      byId("undo").disabled = current.points.length === 0 && !pendingCamera;
+      byId("save").disabled = total < 4 || Boolean(pendingCamera);
+      status.textContent = "Pair " + (active + 1) + " has " + current.points.length + " matches. " +
+        (pendingCamera ? "Mark the corresponding point in " +
+          (pendingCamera === "flir" ? "SoundCam." : "FLIR.") : total + " matches across all pairs.");
+    }
+
+    byId("add").addEventListener("click", async () => {
+      const files = cameras.map(camera => byId(camera + "-file").files[0]);
+      if (files.some(file => !file)) {
+        status.textContent = "Select both images first.";
+        return;
+      }
+      try {
+        const [flir, soundcam] = await Promise.all(files.map(loadImage));
+        const images = { flir, soundcam };
+        if (pairs.length && cameras.some(cam => images[cam].size.join() !== pairs[0].images[cam].size.join())) {
+          throw new Error("Use the same native image dimensions in every pair.");
+        }
+        pairs.push({ images, points: [] });
+        active = pairs.length - 1;
+        picker.add(new Option(String(active + 1), String(active)));
+        picker.value = String(active);
+        clearPending();
+        render();
+      } catch (error) {
+        status.textContent = error.message || "Could not decode the selected images.";
+      }
+    });
+
+    for (const camera of cameras) {
+      const layer = byId(camera + "-layer");
+      layer.addEventListener("click", event => {
+        const chosen = pairs[active];
+        if (!chosen) return;
+        const rect = layer.querySelector("img").getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const [width, height] = chosen.images[camera].size;
+        const x = (event.clientX - rect.left) / rect.width * width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height * height - 0.5;
+        pending[camera] = [Math.max(0, Math.min(width - 1, x)), Math.max(0, Math.min(height - 1, y))];
+        if (cameras.every(name => pending[name])) {
+          chosen.points.push({ ...pending });
+          clearPending();
+        }
+        render();
+      });
+    }
+
+    picker.addEventListener("change", () => { active = Number(picker.value); clearPending(); render(); });
+    zoom.addEventListener("input", render);
+    byId("undo").addEventListener("click", () => {
+      if (cameras.some(camera => pending[camera])) clearPending();
+      else pairs[active].points.pop();
+      render();
+    });
+    byId("save").addEventListener("click", () => {
+      const payload = {
+        format: "ohio-clip-kit-landmarks-v1",
+        coordinate_convention: "Native image pixel centers with zero-based coordinates",
+        plane: byId("plane").value.trim(),
+        dimensions: Object.fromEntries(cameras.map(cam => [cam, pairs[0].images[cam].size])),
+        frame_bindings: pairs.map(pair => Object.fromEntries(cameras.map(cam => [cam, pair.images[cam].file]))),
+        points: pairs.map(pair => pair.points)
+      };
+      const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "points.json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+  </script>
+</body>
+</html>

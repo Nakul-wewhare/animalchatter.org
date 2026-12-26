@@ -1,0 +1,70 @@
+---
+title: "Recording vampire bat interactions"
+description: "How I synchronize SoundCam acoustic maps, FLIR video and Avisoft recordings to study vocal exchanges."
+toc: true
+css: ../field.css
+---
+
+[Toolbox](../) · SoundCam, FLIR & Avisoft · Work in progress
+
+:::: {.localization-pair}
+```{=html}
+<figure class="phd-film">
+  <video controls muted loop playsinline preload="none" poster="../../../assets/media/bats/sound-localization-poster.jpg" aria-label="Vampire bat vocalizations localized relative to the bats in the video">
+    <source src="../../../assets/media/bats/sound-localization.mp4" type="video/mp4">
+  </video>
+  <figcaption>The small cyan circle marks the estimated sound source. The vertical line in the spectrogram marks the corresponding video frame.</figcaption>
+</figure>
+```
+
+::: {.localization-text}
+When two bats are calling back and forth, a microphone alone can tell me when each call occurred. To ask whether one bat approached or turned towards the other after a call, I also need to know **who called and where both bats were at that moment**.
+
+We built a recording system that combines three streams:
+
+- **Avisoft** records the ultrasonic calls at 250 kHz. I use the original waveform to measure each call.
+- **FLIR** records behaviour at 60 frames per second. Each camera exposure leaves a digital marker in the audio file.
+- **SoundCam** uses a microphone array to estimate where sound originates. We save the acoustic maps, reference audio and device timestamps, along with an optical view for spatial calibration.
+
+[Recording code](../../../assets/toolbox/recording/bat-talk-acquisition.zip){.btn .btn-primary download="bat-talk-acquisition.zip"}
+[Timing tools & example](../../../assets/toolbox/recording/bat-talk-timing.zip){.btn .btn-outline-primary download="bat-talk-timing.zip"}
+:::
+::::
+
+## How we record
+
+We point a FLIR Blackfly S and the SoundCam at the same part of the enclosure, keeping fixed landmarks visible in both views. We route the FLIR exposure signal (`ExposureActive`) into the digital input of an Avisoft UltraSoundGate 1216H. The signal marks the exposures without interrupting the audio.
+
+1. **Start SoundCam.** Confirm that the recorder is writing acoustic maps, optical frames and reference audio, each with its own timestamp.
+2. **Start Avisoft, then FLIR.** Once the WAV file is growing, leave a second of audio before starting the camera. This lets us find the first exposure marker. We save the frame ID and camera timestamp with each image.
+3. **Mark both ends of the recording.** A Teensy controller flashes an LED and sounds a buzzer three times, with 60 ms pulses and 60 ms gaps. We request a group about one second into the video and another at the end of the observation period. For ten minutes of behaviour we record 611 seconds of video, using seconds 5 to 605 for analysis.
+4. **Check the files.** Compare the saved frames with the exposure markers, look for gaps in the SoundCam timestamps and confirm that both audio systems picked up the cues.
+
+### Try the recording code
+
+Unzip the [acquisition example](../../../assets/toolbox/recording/bat-talk-acquisition.zip) and run `python capture.py`. It walks through one recording without connecting to equipment. The [README](../../../assets/toolbox/recording/acquisition/README.md) explains how to connect the sequence to your own device drivers. A second script, `frame_clock.py`, reads an original WAV and camera log and creates the exposure table used below.
+
+This example adapts the **2 December 2026** version of our recording software. The setup documented then used five microphone channels; the food-sharing recording below used four. The download includes the recording sequence and checks, not the full lab application, device drivers or firmware.
+
+### Using your own recordings
+
+The [read-only adapters](../../../assets/toolbox/recording/bat-talk-adapters.zip) let the timing tools read audio and acoustic maps directly from a completed **Bat Talk v1** archive. If you already record with a FLIR Blackfly S, the second adapter reads each image, frame ID and timestamp from an already-running camera. The [adapter guide](../../../assets/toolbox/recording/adapters/README.md) shows how to connect both. These readers were tested with simulated inputs, not live equipment.
+
+## Matching a call to a video frame
+
+The recorders do not share a clock. I use the six buzzer onsets to estimate the offset between the two audio streams and how much their clocks drift apart. I can then map a SoundCam timestamp to an Avisoft sample and find the nearest recorded FLIR exposure. Assuming a constant map rate would shift the alignment whenever a packet is missing.
+
+Unzip the [timing tools and example](../../../assets/toolbox/recording/bat-talk-timing.zip), open a terminal in that folder and run:
+
+```bash
+python -m pip install numpy
+python example.py
+```
+
+The example uses **995 measured map timestamps** from a food-sharing recording. The first maps to WAV sample 5,330,918.19 and FLIR frame 1,199, counting from zero. This reproduces the timing calculation; it does not measure sensor latency.
+
+## Matching the two views
+
+I mark the same fixed landmarks in the SoundCam and FLIR images, then project the estimated sound source onto the video. The enclosure is three-dimensional, so a good match on one plane may not hold at another depth. I check the projection against the spacing between bats and leave ambiguous calls unassigned. [More on identifying the caller](../../../research/themes/mapping-bat-social-calls/).
+
+The timing tools include my offline synchronization script, a landmark editor and spatial calibration code. The [guide](../../../assets/toolbox/recording/README.md) describes the required recording formats and how to use your own data.

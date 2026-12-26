@@ -1,61 +1,122 @@
 ---
-title: Open Tools
-description: "Bioacoustics tools, scripts, examples, and collaboration opportunities from Animal Chatter."
-page-layout: full
-toc: false
+title: "Bioacoustics toolbox"
+description: "Python notebooks, annotated vampire bat calls and trained models for segmentation, acoustic measurements, clustering and sequence analysis."
+toc: true
+toc-depth: 2
+css: field.css
 ---
 
-::: {.eyebrow}
-Open bioacoustic software
+[Working notes · Python]{.phd-label}
+
+::: {.bench-intro}
+Where does one note end and the next begin? In my recordings of vampire bats, that decision changes the sequence I’m trying to explain. Here’s how I check the boundaries, measure each note and explore which sounds are similar.
 :::
 
-This section will catalogue software and reproducible workflows developed for acoustic, behavioural, and vocal-sequence data. A tool will be listed only when its scope, dependencies, example data, validation status, licence, and citation information are documented.
-
-::: {.status-badge .status-badge--developing}
-In progress · first releases coming soon
+::: {.tool-downloads}
+[Download notebooks & data · 1.1 MB](../../assets/toolbox/bat-notebooks.zip){.btn .btn-primary download="bat-notebooks.zip"}
+[Explore the acoustic maps ↗](../../assets/toolbox/panama-viewer.html){.btn .btn-outline-primary target="_blank" rel="noopener"}
 :::
 
-## Documentation required for release
+```{=html}
+<figure class="bench-figure">
+<img src="../../assets/toolbox/panama-detections.png" width="1550" height="635" alt="Spectrogram of seven notes. Band energy merges PA002 through PA004, the blob detector locates two notes, and YOLO26n separates all seven in this window.">
+<figcaption>144 milliseconds from Panama. The first three annotated notes merge into one band-energy detection. In this window, YOLO separates all seven. The full five seconds include missed notes as well.</figcaption>
+</figure>
+```
 
-::: {.feature-grid}
-::: {.feature-card}
-### Analytical scope
+:::: {.bench-paths}
+::: {}
+**[Vocal sequences →](sequences/index.qmd)**
 
-The biological or computational question addressed, the intended input and output, and conditions under which a different method is preferable.
+What changes when we account for repetition? Try the parrot and marmoset analyses on annotated bouts from our papers.
 :::
 
-::: {.feature-card}
-### Reproducible example
+::: {}
+**[Bat Talk recording setup →](recording/index.qmd)**
 
-Installation instructions, versioned dependencies, inspectable input data, expected output, and a complete minimal workflow.
+How we combine SoundCam, FLIR and Avisoft to match a sound to a moment in the video. Includes the recording sequence, adapters and timing checks.
+:::
+::::
+
+## Run the bat example
+
+The download includes a [five-second WAV](../../assets/toolbox/data/panama.wav){download="panama.wav"} and [74 annotated intervals](../../assets/toolbox/data/notes.csv){download="notes.csv"} from a common vampire bat recording in Panama. I filtered out frequencies below 10 kHz and kept the original 250 kHz sampling rate. A note here is an annotated sound unit, not necessarily a complete call.
+
+Unzip the folder. In a fresh Python environment, open a terminal in that folder and run:
+
+```bash
+python -m pip install -r workshop-requirements.txt
+python -m jupyter lab
+```
+
+[Browse the source on GitHub](https://github.com/Nakul-wewhare/animalchatter.org/tree/main/assets/toolbox) or start with any of the first four notebooks, or open **05_workflow.ipynb** for the whole analysis. Each example runs locally with saved model outputs. You only need the [model files](#models) to run inference yourself.
+
+## What’s in the notebooks?
+
+[01 · Segmentation]{.bench-step}
+
+I compare a detector that follows energy in a frequency band with one that finds connected regions on a spectrogram. Then I overlay the predictions from my YOLO26n model. Across five seconds, these methods return 71, 15 and 56 candidates respectively. Similar counts can hide different errors, so I check the intervals themselves.
+
+```python
+import fieldkit as kit
+
+audio, rate, notes = kit.example()
+energy, blobs = kit.segment(audio, rate)
+```
+
+[02 · Acoustic measurements]{.bench-step}
+
+For each note, I calculate 17 measurements, including duration, mean frequency and spectral entropy. Mel and linear frequency cepstral coefficients (MFCCs and LFCCs) summarise how the spectrum changes throughout a note. Dynamic time warping (DTW) lets me compare two notes even if their frequency contours unfold at different rates.
+
+```python
+metrics = kit.measure(audio, rate, notes)
+mfcc, diagnostics = kit.cepstra(audio, rate, notes, "mel")
+clips = dict(kit.units(audio, notes))
+a, b = [kit.frames(clips[key], rate) for key in ("PA002", "PA003")]
+print(kit.dtw_distance(a, b))                  # Unconstrained
+print(kit.dtw_distance(a, b, band_prop=0.20))  # Limit relative timing shifts
+```
+
+The last example uses a variational autoencoder (VAE) to represent each eligible note as 32 numbers. I compare which notes are neighbours under each representation, rather than assuming they capture the same acoustic differences.
+
+[03 · Clustering]{.bench-step}
+
+`kit.cluster(metrics)` runs k-means, Ward hierarchical clustering and HDBSCAN on the standardised measurements. I vary the number of clusters and check which notes stay together. A stable cluster is a candidate for closer inspection, not evidence that bats recognise a distinct call type.
+
+[04 · Acoustic space]{.bench-step}
+
+[Open the UMAP and PaCMAP viewer](../../assets/toolbox/panama-viewer.html){target="_blank" rel="noopener"}. Select a point to find the same note on both maps, inspect its spectrogram and hear it slowed tenfold. Colour shows mean frequency. The notebook builds the viewer as a single HTML file you can use offline.
+
+[05 · From WAV to acoustic space]{.bench-step}
+
+This time I start with the detector’s candidates instead of the annotations. The notebook creates a table of measurements and a map based on MFCCs. Each point keeps its ID, so I can trace a surprising cluster back to the sounds that produced it.
+
+## Trained models {#models}
+
+These models expect **mono audio at 250 kHz**. I trained them for vampire bat recordings. Check results on your own recordings before using them to measure a repertoire or count notes.
+
+### Note detection · YOLO26n
+
+::: {.tool-downloads}
+[Detector · 9.7 MB](../../assets/toolbox/detector/yolo26n.onnx){.btn .btn-primary download="yolo26n.onnx"}
+[Source, training & export code](../../assets/toolbox/detector/yolo-source.zip){.btn .btn-outline-primary download="yolo-source.zip"}
 :::
 
-::: {.feature-card}
-### Validation and status
+Extract the source into the notebook folder and put `yolo26n.onnx` beside `detector/detect.py`. Then rerun notebook 01 or 05. I trained this single-class detector with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics/tree/v8.4.175). The detector and its source are shared under [AGPL-3.0](../../assets/toolbox/detector/LICENSE.txt).
 
-An experimental, stable, or archived designation; tests or validation evidence; known limitations; version information; and the date of the most recent substantive update.
+### Acoustic representation · Chatter VAE
+
+::: {.tool-downloads}
+[Encoder · 78 MB](../../assets/toolbox/models/chatter-encoder.onnx){.btn .btn-primary download="chatter-encoder.onnx"}
+[Decoder · 74 MB](../../assets/toolbox/models/chatter-decoder.onnx){.btn .btn-outline-primary download="chatter-decoder.onnx"}
 :::
 
-::: {.feature-card}
-### Licence and citation
+Put the files in `models/` and rerun notebook 02. The encoder returns the posterior means for the 18 annotated notes at least 5 ms long. The optional decoder reconstructs a spectrogram image, not the original waveform. I trained the VAE using [Chatter](https://github.com/masonyoungblood/chatter).
 
-An explicit software licence, citation guidance, source repository, release archive where appropriate, and instructions for reporting reproducible problems.
-:::
-:::
+[Model settings and checksums](../../assets/toolbox/models/README.md) · [Notebook instructions](../../assets/toolbox/START-HERE.txt)
 
-::: {.callout-note}
-Until an individual tool page displays a licence, treat that tool as not yet released for reuse. Public source code without a licence is not automatically open-source software.
-:::
+## A work in progress
 
-::: {.collaboration-cta}
-::: {.collaboration-cta__content}
-## Try the tools—or tell me what would help
+These are the functions I share when someone asks how I ran an analysis. They’re still evolving. If something looks odd, or you’re working with a different species and want to compare notes, [get in touch](../../contact.qmd). I’d love to hear how you’re using them.
 
-The tools will be free to use under their stated licences. If something breaks, if you test a workflow on another species, or if you have an idea that would make a tool more useful, please email me. I am especially happy to work closely when a technical problem grows out of a real research question.
-:::
-
-::: {.collaboration-cta__actions}
-[Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[Visit GitHub](https://github.com/Nakul-wewhare){.btn .btn-outline-primary}
-:::
-:::
+[Methods](../) · [Bioacoustics resources](../resources/)
