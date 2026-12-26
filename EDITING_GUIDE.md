@@ -29,13 +29,15 @@ site; approved edits still need to be transferred into the corresponding
 | Home | `index.qmd` |
 | About | `about/index.qmd` |
 | Research overview | `research/index.qmd` |
-| Vocal matching | `research/themes/vocal-matching/index.qmd` |
-| Call combinations | `research/themes/call-combinations/index.qmd` |
+| Chapter 1 · Mapping calls to behaviour | `research/themes/mapping-bat-social-calls/index.qmd` |
+| Chapter 2 · Rapid vocal matching | `projects/vampire-bat-vocal-matching.qmd` |
+| Chapter 3 · Information in call sequences | `research/themes/call-combinations/index.qmd` |
+| Chapter 4 · Sequence learning | `projects/vampire-bat-sequence-learning.qmd` |
+| Chapter 5 · Predicting function | `projects/contextual-embeddings-vocal-sequences.qmd` |
+| Background on vocal matching | `research/themes/vocal-matching/index.qmd` |
 | Acoustic spaces | `research/themes/acoustic-spaces/index.qmd` |
 | Linguistic laws | `research/themes/linguistic-laws/index.qmd` |
-| Mapping calls to behaviour | `research/themes/mapping-bat-social-calls/index.qmd` |
 | Vocal identity | `research/themes/identity-cue-or-signal/index.qmd` |
-| Contextual embeddings | `projects/contextual-embeddings-vocal-sequences.qmd` |
 | Other research projects | one file per project inside `projects/` |
 | Publications | `publications/index.qmd` |
 | Blog | `notes/index.qmd` |
@@ -43,13 +45,15 @@ site; approved edits still need to be transferred into the corresponding
 | Old `/blog/` forwarding page | `blog/index.qmd` |
 | Methods overview | `methods/index.qmd` |
 | Resources | `methods/resources/index.qmd` |
-| Open Tools | `methods/tools/index.qmd` |
+| Bioacoustics Toolbox | `methods/tools/index.qmd` |
 | Contact | `contact.qmd` |
 | CV landing page | `cv/index.qmd` |
 | CV content | `cv/source/NewCVprinceton.tex` and `cv/Nakul_Wewhare_CV.pdf` |
 
 The top navigation is configured in `_quarto.yml`. Site-wide visual design is
-in `styles.scss`.
+in `styles.scss`. When changing a chapter title, update both the page and `research/index.qmd`. The download links on the toolbox page use files in `assets/toolbox/`. If you change the Python functions, update the zip and test the extracted example, too.
+
+The Chapter 1 map uses the saved October VAE PaCMAP coordinates (no re-fitting), all 1,400,308 notes, and 24 example spectrograms. The plot uses the Bioacoustics Toolbox map renderer with the equivalent of explorer point size 0.8, opacity 0.14 and seed 0. The full-size PNG contains a print key. The website uses the text key in the Chapter 1 page instead. Update both when replacing the figure. Keep the original coordinates and recordings outside the website.
 
 ## Editing an existing page
 

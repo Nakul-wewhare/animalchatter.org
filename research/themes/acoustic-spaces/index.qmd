@@ -7,10 +7,6 @@ toc-depth: 2
 ---
 
 ::: {.theme-page-hero}
-::: {.theme-page-hero__number}
-03
-:::
-
 ::: {.theme-page-hero__copy}
 ::: {.eyebrow}
 Acoustic representation & repertoire structure
@@ -181,6 +177,6 @@ I am always happy to compare representations, validation choices, or behavioural
 
 ::: {.collaboration-cta__actions}
 [Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[All six themes](../../){.btn .btn-outline-primary}
+[PhD research](../../){.btn .btn-outline-primary}
 :::
 :::

@@ -1,55 +1,52 @@
 ---
-title: Sequence-Level Vocal Convergence in Common Marmosets
-description: "A preprint testing audience-dependent changes in call-sequence structure and individual phee-call acoustics following pair formation."
-date: 2026-03-20
-categories: [marmosets, sequence structure, vocal accommodation, preprint]
+title: Sequence-level vocal convergence in common marmosets
+description: "After pair formation, common marmosets converged in how they ordered calls when calling to non-partners. We detected no convergence in individual phee-call acoustics."
+date: 2026-12-11
+categories: [marmosets, sequence structure, vocal accommodation, peer-reviewed]
 toc: true
 ---
 
-::: {.status-badge .status-badge--developing}
-Public preprint · manuscript in revision
+::: {.status-badge .status-badge--complete}
+Peer-reviewed article · iScience
 :::
 
-::: {.callout-note}
-This manuscript is available on bioRxiv and is currently in revision. It has not completed peer review.
-:::
+Most studies of vocal accommodation ask whether social partners become more similar in the acoustic structure of individual calls. I asked whether partners can also converge in how they combine existing calls into sequences, and whether this depends on whom they are calling to.
 
-## Study objective
+[Read the paper](https://doi.org/10.1016/j.isci.2026.118484) · [Recordings, data and code](https://doi.org/10.5281/zenodo.24377091)
 
-The study tests whether pair formation is followed by convergence in sequence organization, individual phee-call acoustics, or both, and whether any change depends on the audience to which calls are directed.
+## Pair formation and social audience
 
-## Study design
+I analysed longitudinal recordings of six adult common marmosets (*Callithrix jacchus*). Three males and three females were recorded in all nine possible male–female combinations before pairing and again after they had lived in three pairs for four months.
 
-Three male and three female common marmosets were recorded in all nine possible male–female combinations. After three permanent pairs were formed and co-housed, the recording design was repeated four months later. Calls were therefore compared before and after pair formation and separately for partner and non-partner audiences.
+For each pair, I compared the vocal repertoires of the same two individuals in two social contexts. In one, they called to each other. In the other, each called separately to individuals of the opposite sex outside the pair. This design allowed us to ask whether the same partners converged differently depending on their audience.
 
-## Acoustic and sequence representations
+## Comparing sequences and individual calls
 
-Sequence similarity was quantified using transition probabilities, bigram distributions, repeat-length distributions, and local sequence alignment. Individual phee-call similarity was quantified using spectro-temporal measurements, MFCC representations, constrained dynamic time warping, and a variational autoencoder.
+A phee sequence is a bout of two or more calls that includes at least one phee, a long-distance contact call. A sequence can consist entirely of phees or include other call types.
 
-The use of multiple representations at both levels tests whether the estimated pattern is robust to a particular feature set or distance metric.
+- **Sequence structure.** I compared 1,619 sequences using call transition probabilities, frequencies of adjacent call pairs, distributions of phee repetitions and local sequence alignment.
+- **Call structure.** I compared 3,612 individual calls using spectrotemporal measurements, mel-frequency cepstral coefficients, dynamic time warping and a variational autoencoder.
 
-## Results reported in the preprint
+## What changed after pairing?
 
-Following pair formation, partners showed increased sequence similarity when calling to non-partners. The combined model and three of four sequence measures supported this pattern; repeat-length distributions showed no clear change in the non-partner condition. No comparable convergence was detected in partner-directed sequences. Individual phee-call acoustics showed no clear convergence in either audience context across the four representations.
+Partners’ sequences became more similar when each animal called to non-partners. We detected this change in transition probabilities, frequencies of adjacent call pairs and local alignment. The distribution of phee repetitions showed no clear change in this context. We found no overall convergence in sequences directed towards the partner, or in the acoustics of individual phee calls in either context.
 
-The estimated sequence-level change was therefore audience dependent rather than a general increase in similarity between partners. This pattern supports socially contingent plasticity in sequence production while leaving the underlying mechanism unresolved.
+We also compared animals that had never formed a pair with each other. Their sequences became somewhat more similar over the same period, but the change was substantially larger between partners.
 
-One interpretation is that sequence organization forms a pair-associated signature expressed toward non-partners. The production data support sequence-level flexibility, but do not establish receiver recognition, shared meaning, or a learned convention.
+## What might receivers learn from a sequence?
 
-## Interpretation
+The audience-specific pattern raises the possibility that a sequence could signal pair affiliation to other group members. Testing this hypothesis requires playback experiments that vary sequence structure while controlling the acoustic properties of individual calls.
 
-Studies of vocal accommodation often emphasize the acoustic form of individual calls. These results show that sequence order and repetition can vary independently of individual-call acoustics and that audience context is necessary for interpreting convergence estimates.
+Our sample comprised only three pairs. For one pair, we lacked enough observations to compare partner-directed sequences after pairing. The audience effect persisted when we restricted the comparison to the two pairs with data in all conditions.
 
-## Limitations and planned tests
-
-The study includes three pairs, and one pair lacked partner-after observations. The four-month interval between recording periods was not accompanied by an unpaired control group or repeated pre-pairing baseline; temporal drift, arousal, and other pair-specific changes therefore cannot be excluded. Playback or interactive experiments are required to test receiver perception and whether the convergent sequence features communicate pair affiliation.
-
-## Research themes
+## Related research
 
 - [Call combinations and sequence learning](../research/themes/call-combinations/)
-- [Acoustic representations and contextual embeddings](../research/themes/acoustic-spaces/)
-- [Identity: passive cue or active signal?](../research/themes/identity-cue-or-signal/)
+- [Constructing and validating acoustic spaces](../research/themes/acoustic-spaces/)
+- [Identity cues and signals](../research/themes/identity-cue-or-signal/)
 
-## Preprint
+## Publication
 
-Wewhare, N., Burkart, J. M., and Wierucka, K. (2026). **Sequence-level vocal convergence in common marmosets.** *bioRxiv*. [Read the preprint](https://doi.org/10.64898/2026.03.20.713272).
+Wewhare, N., Burkart, J. M., and Wierucka, K. (2027). [Sequence-level vocal convergence in common marmosets](https://doi.org/10.1016/j.isci.2026.118484). *iScience*, 30(1), 118484. Published online 11 December 2026.
+
+[Original bioRxiv preprint, 20 March 2026](https://doi.org/10.64898/2026.03.20.713272)

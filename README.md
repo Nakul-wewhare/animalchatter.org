@@ -11,7 +11,7 @@ For page-by-page editing instructions and the workflow for new Blog posts, see
 - Research project pages
 - A publications page
 - A categorized Blog for field stories, project updates, reading syntheses, and methods writing
-- Open Tools and curated Resources sections
+- A downloadable Python bioacoustics toolbox and curated methods resources
 - Reusable writing and media templates in `templates/`
 - A CV page with downloadable PDF
 - A GitHub Actions workflow for deployment

@@ -7,10 +7,6 @@ toc-depth: 2
 ---
 
 ::: {.theme-page-hero}
-::: {.theme-page-hero__number}
-01
-:::
-
 ::: {.theme-page-hero__copy}
 ::: {.eyebrow}
 Vocal matching & directed exchanges
@@ -133,6 +129,6 @@ I would love to hear from people comparing response-timing models, developing pl
 
 ::: {.collaboration-cta__actions}
 [Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[All six themes](../../){.btn .btn-outline-primary}
+[PhD research](../../){.btn .btn-outline-primary}
 :::
 :::

@@ -18,11 +18,7 @@ Annotated methods resources
 
 # Bioacoustics and vocal-sequence methods
 
-This annotated collection focuses on resources for moving from raw audio to acoustic representations, time-series comparisons, and analyses of vocal sequences. Entries are selected for methodological clarity, reusable implementations, or explicit treatment of assumptions and validation. The collection will expand as the methods section develops.
-
-::: {.status-badge .status-badge--developing}
-In progress · more resources coming
-:::
+These are the tutorials, packages and papers I recommend for analysing animal vocalizations. My own [Python functions](../tools/) include a worked example.
 :::
 :::
 
@@ -140,43 +136,4 @@ Hao and colleagues' **Parameter-Free Audio Motif Discovery in Large Data Archive
 DTW can align signals that differ in temporal rate, but alignment flexibility does not establish biological validity. The feature series, normalization, global constraint, local cost, and warping window should follow from the biological hypothesis. Alignment paths should be inspected, and the resulting distance should be validated against an independent outcome such as caller identity, behavioural context, or receiver response.
 :::
 
-## Planned additions
-
-::: {.question-grid}
-::: {.question-card}
-### Acoustic spaces
-
-Preprocessing, feature extraction, distance structure, dimensionality reduction, clustering, representation validation, and uncertainty.
-:::
-
-::: {.question-card}
-### Vocal sequences
-
-Unit definitions, transition models, repetition, local alignment, generative null models, and audience effects.
-:::
-
-::: {.question-card}
-### Sound plus behaviour
-
-Synchronization of audio, video, caller identity, behavioural annotation, spatial position, and social context.
-:::
-
-::: {.question-card}
-### Reproducible projects
-
-Metadata standards, versioned code and environments, demonstration data, automated tests, and explicit validation status.
-:::
-:::
-
-::: {.collaboration-cta}
-::: {.collaboration-cta__content}
-## Found a resource I should add?
-
-Send it my way. I am always happy to discover a useful tutorial, software package, benchmark dataset, or methods paper. A link and one line about why you found it helpful is enough; selected additions will be credited and annotated.
-:::
-
-::: {.collaboration-cta__actions}
-[Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[Open tools · coming soon](../tools/){.btn .btn-outline-primary}
-:::
-:::
+[Bioacoustics Toolbox](../tools/) · [Suggest a resource](../../contact.qmd)

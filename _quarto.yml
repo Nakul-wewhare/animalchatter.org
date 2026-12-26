@@ -10,7 +10,7 @@ project:
 website:
   title: "Animal Chatter"
   site-url: https://animalchatter.org
-  description: "Academic website for Nakul Wewhare: animal communication, bioacoustics, vocal learning, and research notes."
+  description: "Nakul Wewhare studies the function of vocal sequences in vampire bats at Princeton University."
   favicon: assets/images/brand/animal-chatter-mark-96.png
   navbar:
     pinned: true
@@ -25,29 +25,27 @@ website:
         text: Publications
       - href: notes/index.qmd
         text: Blog
-      - text: Methods
-        menu:
-          - href: methods/index.qmd
-            text: Methods overview
-          - href: methods/tools/index.qmd
-            text: Open Tools
-          - href: methods/resources/index.qmd
-            text: Resources
+      - href: methods/tools/index.qmd
+        text: Toolbox
       - href: about/index.qmd
         text: About
     right:
       - icon: envelope
         text: Contact
         href: contact.qmd
-      - icon: github
-        href: https://github.com/Nakul-wewhare
-        aria-label: GitHub
-      - text: Scholar
-        href: https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en
+      - href: cv/index.qmd
+        text: CV
   search: true
   page-footer:
-    left: "Animal communication, vocal learning, and social behaviour."
-    right: "Built with [Quarto](https://quarto.org) and deployed on GitHub Pages."
+    left: |
+      **This site is a work in progress.** I use it as a [research blog](/notes/) to share projects as they develop, get feedback and pass along things others might find useful.
+
+      Some details in my updates may be inaccurate or out of date. If you spot a mistake, want to use something here or just have a question, [get in touch](/contact.qmd). I’d love to chat!
+    center: |
+      Nakul Wewhare · Princeton University
+
+      I used ChatGPT to build most of this website.
+    right: "[Methods](/methods/) · [Resources](/methods/resources/) · [Google Scholar](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en) · [GitHub](https://github.com/Nakul-wewhare)"
 
 format:
   html:

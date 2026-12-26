@@ -1,74 +1,94 @@
 ---
 pagetitle: "About Nakul Wewhare"
-description: "Why Nakul Wewhare studies how animals communicate, and how that broad question becomes research on vocal interaction, learning, and bioacoustics."
+description: "Nakul Wewhare is a PhD student in the Carter Lab at Princeton University studying vocal communication and social learning."
 page-layout: full
 toc: false
 ---
 
-::: {.visual-hero .visual-hero--compact}
-::: {.visual-hero__content}
-::: {.visual-hero__kicker}
-About Nakul
+:::: {.phd-lead .phd-bio}
+::: {.phd-intro}
+# Nakul Wewhare
+
+I am a PhD student in Ecology and Evolutionary Biology at Princeton University, advised by [Gerry Carter](https://socialbat.org/). I study how common vampire bats combine calls into sequences and how social relationships influence the use of those sequences.
+
+My earlier work with parrots and marmosets led me to ask whether animals learn to arrange calls in particular ways even when the calls themselves change very little.
+
+[PhD research](../research/) · [CV (PDF)](../cv/Nakul_Wewhare_CV.pdf) · [Contact](../contact.qmd)
 :::
 
-# Why I study how animals “talk” to each other
-
-The simplest description of my scientific interest is that I want to understand how animals “talk” to each other: what they communicate, how a signal is directed to a particular partner, what changes when calls are combined, and how individuals learn the vocal patterns of a pair or group.
-
-I use *talk* as a broad, informal term rather than a claim that animal communication is equivalent to human language. A longer-term hope is that an experimentally grounded account of another species' communication system could support a limited form of interspecies communication. Current research remains far from a genuine conversation, but several component questions are increasingly tractable: who produced a signal, who responded, which features vary with social context, and whether manipulating those features changes receiver responses.
-
-::: {.cta-row}
-[Download my CV](../cv/Nakul_Wewhare_CV.pdf){.btn .btn-primary}
-[Research programme](../research/){.btn .btn-outline-primary}
-:::
-:::
-
-::: {.visual-hero__media}
 ```{=html}
-<img class="visual-hero__image visual-hero__image--panama-talk"
-     src="../assets/images/panama-2026/stri-talk.jpg"
-     alt="Nakul Wewhare presents research on common vampire bats at a seminar in Panama."
-     decoding="async"
-     fetchpriority="high"
-     width="1600"
-     height="1200">
+<figure class="phd-film">
+  <img src="../assets/images/panama-2026/stri-talk.jpg" alt="Nakul presenting vampire bat research at the Smithsonian Tropical Research Institute in Panama." width="1600" height="1200">
+</figure>
 ```
-:::
+::::
 
-::: {.visual-hero__credit}
-Speaking about vampire-bat research at a behaviour-group seminar in the Smithsonian Tropical Research Institute's Tupper building, Panama.
-:::
-:::
+## Education and research affiliations
 
-## Research questions
+::: {.institution-grid .institution-grid--about-final}
+::: {.institution-card .institution-card--current}
+```{=html}
+<a class="institution-card__logo" href="https://eeb.princeton.edu/" aria-label="Princeton University Ecology and Evolutionary Biology">
+  <img src="../assets/images/institutions/princeton-university.png"
+       alt="Princeton University logo"
+       loading="lazy"
+       decoding="async"
+       width="3840"
+       height="2160">
+</a>
+```
 
-Animal communication is structured across several levels: calls occur within sequences, responses depend on particular partners, and vocal behaviour can change through social learning. My work therefore addresses both **the information represented in vocal interactions** and **the validity of the methods used to infer that information**.
+::: {.institution-card__body}
+[Current]{.institution-card__label}
 
-::: {.feature-grid}
-::: {.feature-card}
-### Interactional and sequence structure
+### [Princeton University](https://eeb.princeton.edu/)
 
-How are vocal exchanges initiated and maintained? Does acoustic matching predict directed responses? How do order, repetition, and timing alter the information available to a receiver?
-:::
-
-::: {.feature-card}
-### Social learning and group conventions
-
-Do partners or groups converge in call structure or sequence organization? How do affiliation, dominance, audience, and social-network position affect vocal learning?
-:::
-
-::: {.feature-card}
-### Individual identity: signal or cue
-
-Which acoustic correlates of caller identity arise incidentally from anatomy, and which are learned or maintained because receivers use them as identity signals?
+**PhD student · Ecology & Evolutionary Biology.** [Carter Lab](https://socialbat.org/) · advised by [Gerald G. Carter](https://eeb.princeton.edu/people/gerald-g-carter) · 2025–present
 :::
 :::
 
-## Why bats
+::: {.institution-card .institution-card--iiser}
+```{=html}
+<a class="institution-card__logo" href="https://www.iiserpune.ac.in/" aria-label="IISER Pune">
+  <img src="../assets/images/institutions/iiser-pune.png"
+       alt="IISER Pune logo"
+       loading="lazy"
+       decoding="async"
+       width="1080"
+       height="1080">
+</a>
+```
 
-Bats are a strong comparative system because both perception and vocal production are highly specialized for acoustic behaviour, while their social communication remains less well characterized than echolocation. Common vampire bats are particularly useful because their cooperative behaviour, reciprocity, kinship, and long-term social relationships provide an unusually detailed behavioural framework for interpreting vocal interactions.
+::: {.institution-card__body}
+[Scientific training]{.institution-card__label}
 
-My doctoral research investigates vocal matching near the onset of calling bouts, non-random call combinations, population and group variation, and the potential social learning of sequence conventions. These are active analyses and experiments; proposed functions are presented as hypotheses and are separated from descriptive or correlational evidence.
+### [IISER Pune](https://www.iiserpune.ac.in/)
+
+**BS–MS Dual Degree · Biology.** Interdisciplinary undergraduate and master's training · 2020–2025
+:::
+:::
+
+::: {.institution-card .institution-card--jncasr}
+```{=html}
+<a class="institution-card__logo" href="https://www.jncasr.ac.in/" aria-label="Jawaharlal Nehru Centre for Advanced Scientific Research">
+  <img src="../assets/images/institutions/jncasr.png"
+       alt="JNCASR logo"
+       loading="lazy"
+       decoding="async"
+       width="200"
+       height="200">
+</a>
+```
+
+::: {.institution-card__body}
+[Master's thesis research]{.institution-card__label}
+
+### [JNCASR](https://www.jncasr.ac.in/)
+
+**[ECEB Lab](https://sites.google.com/view/eceb-lab) · Evolutionary and Organismal Biology Unit.** Budgerigar social networks and vocal learning · supervised by Anand Krishnan · 2024–2025
+:::
+:::
+:::
 
 ## Previous work
 
@@ -84,7 +104,7 @@ My doctoral research investigates vocal matching near the onset of calling bouts
 ```
 
 ::: {.previous-work-intro__copy}
-Before moving to vampire bats, I worked across field behaviour, automated experiments, computer vision, bioacoustics, and social-network analysis. Each project sharpened a different part of the same broad question: how animals use information and how social experience shapes behaviour.
+I have studied vocal learning, courtship and social behaviour in birds and mammals, using field experiments, acoustic recordings and behavioural observations.
 :::
 :::
 
@@ -157,13 +177,13 @@ I built a microcontroller-based training setup for a delay-instructed zebra-finc
 
 ::: {.previous-work-card .previous-work-card--text}
 ::: {.previous-work-card__body}
-[Sequence analysis · manuscript in revision]{.previous-work-card__label}
+[Sequence analysis · iScience]{.previous-work-card__label}
 
 ### Sequence convergence in common marmosets
 
-I developed sequence-comparison methods to test how vocal organization changes after pair formation. The public preprint reports audience-dependent convergence in sequence structure, without clear convergence in individual phee-call acoustics.
+I developed sequence-comparison methods to test how vocal organization changes after pair formation. Partners converged in sequence structure when calling to other individuals, without detectable convergence in the acoustics of individual phee calls.
 
-[Project summary](../projects/marmoset-vocal-convergence.qmd) · [Preprint](https://doi.org/10.64898/2026.03.20.713272)
+[Project summary](../projects/marmoset-vocal-convergence.qmd) · [Paper](https://doi.org/10.1016/j.isci.2026.118484)
 :::
 :::
 
@@ -212,124 +232,6 @@ The clip shows a male directing warble song and repeated head and body movements
 This colony video shows the observation setting used for manual behavioural annotation. For my master's thesis, I constructed interaction and association networks from formally coded behaviour, then tested whether social-network structure predicted longitudinal change in vocal repertoires.
 
 [Project summary](../projects/social-networks-and-vocal-learning.qmd)
-:::
-:::
-:::
-
-## How I think about methods
-
-Every acoustic representation emphasizes some dimensions of signal variation and suppresses others. LFCCs, MFCCs, spectro-temporal measurements, dynamic time warping, and variational autoencoders can therefore produce different similarity structures. I compare representations and validation criteria to determine which biological inferences are robust to these analytical choices.
-
-Separately, I am evaluating whether distributional models adapted from natural-language processing can recover functional relationships among discrete call types from sequence context. Simulation provides a controlled test of representation recovery; empirical validation requires comparison with independently annotated behaviour and receiver responses. This distinction is important: an acoustic space represents similarity in signal structure, whereas a contextual embedding represents similarity in patterns of use.
-
-The [Research](../research/) section links these questions to specific datasets and projects. [Publications](../publications/) lists formal research outputs, and the [Blog](../notes/) contains field reports, analysis updates, methods notes, and literature syntheses.
-
-## Elsewhere
-
-::: {.contact-grid}
-::: {.feature-card}
-### Curriculum vitae
-
-[View the CV page](../cv/) or [download the PDF](../cv/Nakul_Wewhare_CV.pdf).
-:::
-
-::: {.feature-card}
-### Google Scholar
-
-[Browse publications and citations](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en).
-:::
-
-::: {.feature-card}
-### GitHub
-
-[Explore code and repositories](https://github.com/Nakul-wewhare).
-:::
-
-::: {.feature-card}
-### Carter Lab
-
-[Vampire-bat communication, cooperation, and social cognition](https://socialbat.org/) at Princeton EEB.
-:::
-:::
-
-::: {.collaboration-cta}
-::: {.collaboration-cta__content}
-## Something here catch your attention?
-
-Send me a note. I am always happy to talk about animal communication, exchange ideas, help where I can, or hear about a dataset or method you are excited about. The idea can be early and the email can be short.
-:::
-
-::: {.collaboration-cta__actions}
-[Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[Visit the blog](../notes/){.btn .btn-outline-primary}
-:::
-:::
-
-## The institutions that shaped my science
-
-My academic path is an important part of how I see myself as a scientist. I am now a PhD student in Princeton's Department of Ecology & Evolutionary Biology and a member of the Carter Lab. Before Princeton, the BS–MS programme at IISER Pune gave me the freedom to move across biology, mathematics, computation, and animal behaviour; my master's thesis research in the ECEB Lab at JNCASR turned that broad training into sustained work on social relationships and vocal learning.
-
-::: {.institution-grid .institution-grid--about-final}
-::: {.institution-card .institution-card--current}
-```{=html}
-<a class="institution-card__logo" href="https://eeb.princeton.edu/" aria-label="Princeton University Ecology and Evolutionary Biology">
-  <img src="../assets/images/institutions/princeton-university.png"
-       alt="Princeton University logo"
-       loading="lazy"
-       decoding="async"
-       width="3840"
-       height="2160">
-</a>
-```
-
-::: {.institution-card__body}
-[Current]{.institution-card__label}
-
-### [Princeton University](https://eeb.princeton.edu/)
-
-**PhD student · Ecology & Evolutionary Biology.** [Carter Lab](https://socialbat.org/) · advised by [Gerald G. Carter](https://eeb.princeton.edu/people/gerald-g-carter) · 2025–present
-:::
-:::
-
-::: {.institution-card .institution-card--iiser}
-```{=html}
-<a class="institution-card__logo" href="https://www.iiserpune.ac.in/" aria-label="IISER Pune">
-  <img src="../assets/images/institutions/iiser-pune.png"
-       alt="IISER Pune logo"
-       loading="lazy"
-       decoding="async"
-       width="1080"
-       height="1080">
-</a>
-```
-
-::: {.institution-card__body}
-[Scientific training]{.institution-card__label}
-
-### [IISER Pune](https://www.iiserpune.ac.in/)
-
-**BS–MS Dual Degree · Biology.** Interdisciplinary undergraduate and master's training · 2020–2025
-:::
-:::
-
-::: {.institution-card .institution-card--jncasr}
-```{=html}
-<a class="institution-card__logo" href="https://www.jncasr.ac.in/" aria-label="Jawaharlal Nehru Centre for Advanced Scientific Research">
-  <img src="../assets/images/institutions/jncasr.png"
-       alt="JNCASR logo"
-       loading="lazy"
-       decoding="async"
-       width="200"
-       height="200">
-</a>
-```
-
-::: {.institution-card__body}
-[Master's thesis research]{.institution-card__label}
-
-### [JNCASR](https://www.jncasr.ac.in/)
-
-**[ECEB Lab](https://sites.google.com/view/eceb-lab) · Evolutionary and Organismal Biology Unit.** Budgerigar social networks and vocal learning · supervised by Anand Krishnan · 2024–2025
 :::
 :::
 :::

@@ -2,6 +2,8 @@
 title: Song and Movement in Budgerigar Courtship
 description: "A peer-reviewed analysis of individual-specific associations between warble-song notes and movements during budgerigar courtship."
 date: 2024-10-21
+image: ../assets/media/budgerigars/budgerigar-courtship-display-poster.jpg
+image-alt: "A male budgerigar displaying to a female on a perch."
 categories: [budgerigars, multimodal communication, courtship, individual variation]
 toc: true
 ---
@@ -10,9 +12,25 @@ toc: true
 Peer-reviewed article · 2024
 :::
 
-## Study objective
+## How do male budgerigars coordinate song and movement?
 
-The study tests whether particular warble-song note types are associated with specific courtship movements and whether note–movement associations are shared across males or are individual specific.
+Male budgerigars repeatedly move their heads and bodies as they sing to females. I asked whether particular movements coincide with specific notes in a male’s warble song and whether different males use the same combinations.
+
+::: {.media-frame .media-frame--landscape}
+```{=html}
+<video controls playsinline preload="none"
+       poster="../assets/media/budgerigars/budgerigar-courtship-display-poster.jpg"
+       aria-label="Budgerigar courtship display with warble song and body movements"
+       aria-describedby="courtship-display-caption">
+  <source src="../assets/media/budgerigars/budgerigar-courtship-display.mp4" type="video/mp4">
+  <a href="../assets/media/budgerigars/budgerigar-courtship-display.mp4">Download the courtship recording</a>
+</video>
+```
+
+::: {#courtship-display-caption .media-frame__caption}
+During this courtship bout, the male directs his warble song and repeated head movements towards the female. We synchronized the audio and video to identify which song notes overlapped with each movement.
+:::
+:::
 
 ## Data and analysis
 

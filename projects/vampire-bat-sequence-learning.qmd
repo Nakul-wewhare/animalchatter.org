@@ -1,0 +1,29 @@
+---
+title: "How adult vampire bats learn group-specific conventions in call sequences"
+description: "A planned colony transfer experiment to distinguish vocal production learning from changes in when and how bats use call sequences."
+toc: false
+---
+
+[Chapter 04 · Planned experiment](../research/){.phd-label}
+
+If two colonies use the same call combination in different contexts, what happens when an adult moves from one colony to the other? A newcomer might change how its calls sound, when it combines them, or both.
+
+## Transferring adults between colonies
+
+I will first measure differences in call structure and sequence use between two colonies. I then plan to form eight groups of four bats, each with one newcomer and three familiar residents. I will balance the direction of transfer so that adults from each colony join groups from the other.
+
+As unfamiliar vampire bats develop cooperative relationships, social grooming typically precedes food sharing. For each newcomer, I will track vocal changes relative to three events: introduction, first grooming with a resident, and first food sharing.
+
+## What changes as relationships form?
+
+**Vocal production learning.** Do the acoustic features of a newcomer’s calls become more similar to those of the residents? I predict that this convergence will occur around the formation of grooming relationships.
+
+**Vocal usage learning.** Does the newcomer begin to use the same combinations as residents in the same behavioural contexts? I predict that this change will occur later, after food sharing begins.
+
+The distinction is important. A newcomer could come to sound like the residents while continuing to use sequences as it did in its original colony. I will also test whether either form of convergence predicts the transition from grooming to food sharing.
+
+## Comparative evidence
+
+In [common marmosets](marmoset-vocal-convergence.qmd), my collaborators and I found that partners converged in sequence structure when calling to individuals outside the pair, without detectable convergence in the acoustics of individual phee calls. The transfer experiment lets me ask whether these two processes also vary independently in vampire bats.
+
+[Previous chapter · Call sequences](../research/themes/call-combinations/) · [Next chapter · Predicting function →](contextual-embeddings-vocal-sequences.qmd)

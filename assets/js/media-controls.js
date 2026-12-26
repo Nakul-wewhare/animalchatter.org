@@ -1,73 +1,21 @@
 (() => {
-  const video = document.querySelector("#hero-acoustic-video");
-  const button = document.querySelector("[data-hero-video-toggle]");
+  const video = document.getElementById("hero-acoustic-video");
+  if (!video) return;
 
-  if (!video || !button) return;
-
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let userPaused = false;
-
-  const showPausedState = () => {
-    button.textContent = "Play animation";
-    button.setAttribute("aria-pressed", "true");
-  };
-
-  const showPlayingState = () => {
-    button.textContent = "Pause animation";
-    button.setAttribute("aria-pressed", "false");
-  };
-
-  const pauseVideo = () => {
-    video.pause();
-    showPausedState();
-  };
-
-  const playVideo = async () => {
-    try {
-      await video.play();
-      showPlayingState();
-    } catch {
-      showPausedState();
-    }
-  };
-
-  button.hidden = false;
-
-  if (reducedMotion.matches) {
-    pauseVideo();
-  } else {
-    playVideo();
+  // Let visitors compare the recordings without overlapping the two audio tracks.
+  const examples = document.querySelectorAll(".behaviour-pair video");
+  for (const clip of examples) {
+    clip.addEventListener("play", () => {
+      for (const other of examples) {
+        if (other !== clip) other.pause();
+      }
+    });
   }
 
-  button.addEventListener("click", () => {
-    if (video.paused) {
-      userPaused = false;
-      playVideo();
-    } else {
-      userPaused = true;
-      pauseVideo();
-    }
-  });
-
-  const handleMotionPreference = (event) => {
-    if (event.matches) {
-      pauseVideo();
-    } else if (!userPaused && document.visibilityState === "visible") {
-      playVideo();
-    }
-  };
-
-  if (typeof reducedMotion.addEventListener === "function") {
-    reducedMotion.addEventListener("change", handleMotionPreference);
-  } else {
-    reducedMotion.addListener(handleMotionPreference);
-  }
-
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden") {
-      video.pause();
-    } else if (!reducedMotion.matches && !userPaused) {
-      playVideo();
-    }
+  // Keep native controls available even when autoplay is blocked.
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (!motion.matches) video.play().catch(() => {});
+  motion.addEventListener("change", () => {
+    if (motion.matches) video.pause();
   });
 })();

@@ -16,7 +16,13 @@ This manuscript is available on bioRxiv and has not yet been peer reviewed.
 
 ## Study objective
 
-The study evaluates which generative processes reproduce observed transition, repetition, predictability, and longer-range structure in vocal sequences across six parrot species.
+When a parrot produces a long string of similar notes, how much of the sequence can we explain by its tendency to repeat a note? I developed this project to compare note repetition with other rules that might explain how six parrot species organize their vocalizations.
+
+```{=html}
+<figure class="phd-film" style="max-width:23rem">
+  <img src="../assets/images/profile/nakul-wewhare-parrot-fieldwork.jpg" alt="Nakul recording parrot calls at a zoo with a directional microphone." loading="lazy">
+</figure>
+```
 
 ## Comparative and modelling approach
 

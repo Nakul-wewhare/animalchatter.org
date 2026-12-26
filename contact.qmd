@@ -1,41 +1,14 @@
 ---
 title: Contact
-page-layout: full
+description: "Contact Nakul Wewhare at Princeton University about animal communication, bioacoustics or research collaborations."
 toc: false
 ---
 
-## Send me an email
+If you have a question about my research, want to try the [toolbox](methods/tools/) on a different species, or just want to talk about animal communication, I’d love to hear from you.
 
-I am always happy to talk about animal communication—whether you have a research question, a strange plot, a method you are trying to make work, a possible collaboration, or simply something you found exciting.
+[**nakul@princeton.edu**](mailto:nakul@princeton.edu)
 
-You do not need a polished proposal or a formal introduction. A short email saying hello and telling me what caught your interest is enough. If you already have a species, dataset, or question in mind, feel free to include it, but that is not a requirement.
+Nakul Wewhare · PhD student\
+[Carter Lab](https://socialbat.org/) · [Ecology and Evolutionary Biology, Princeton University](https://eeb.princeton.edu/)
 
-::: {.contact-welcome}
-**The easiest way to reach me:** [nakul@princeton.edu](mailto:nakul@princeton.edu)
-:::
-
-::: {.contact-grid}
-::: {.feature-card}
-### Email me
-
-[nakul@princeton.edu](mailto:nakul@princeton.edu)
-:::
-
-::: {.feature-card}
-### Google Scholar
-
-[Publications and citations](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en)
-:::
-
-::: {.feature-card}
-### GitHub
-
-[github.com/Nakul-wewhare](https://github.com/Nakul-wewhare)
-:::
-
-::: {.feature-card}
-### Where I work
-
-[Princeton University](https://eeb.princeton.edu/) · PhD student in Ecology & Evolutionary Biology · [Carter Lab](https://socialbat.org/)
-:::
-:::
+[Google Scholar](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en) · [GitHub](https://github.com/Nakul-wewhare) · [CV](cv/)

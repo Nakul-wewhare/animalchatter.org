@@ -7,10 +7,6 @@ toc-depth: 2
 ---
 
 ::: {.theme-page-hero}
-::: {.theme-page-hero__number}
-04
-:::
-
 ::: {.theme-page-hero__copy}
 ::: {.eyebrow}
 Linguistic laws & structured deviations
@@ -102,6 +98,6 @@ I would love to hear about datasets that retain individual identity, social cont
 
 ::: {.collaboration-cta__actions}
 [Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[All six themes](../../){.btn .btn-outline-primary}
+[PhD research](../../){.btn .btn-outline-primary}
 :::
 :::

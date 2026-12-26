@@ -1,121 +1,194 @@
 ---
 title: Publications
-page-layout: full
-toc: false
+description: "Nakul Wewhare’s research on vocal sequence structure, social learning and multimodal communication in marmosets, parrots and vampire bats."
+toc: true
+toc-depth: 2
 ---
 
-Outputs are grouped by publication status. Current citation records are available through [Google Scholar](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en); code, data, and supplementary materials are linked where publicly available.
+In marmosets and budgerigars, social partners can become more similar in how they arrange sounds into sequences. In [common vampire bats](#vampire-bat-matching), a related question is whether matching another bat’s calls helps direct an exchange to that individual.
 
-## Peer-Reviewed Research and Natural-History Notes
+[Google Scholar](https://scholar.google.com/citations?user=T08iq_UAAAAJ&hl=en) · [Curriculum vitae](../cv/Nakul_Wewhare_CV.pdf)
+
+## Peer-reviewed articles and notes {#peer-reviewed-research-and-natural-history-notes}
 
 ::: {.publication-stack}
 ::: {.publication-entry}
-#### Wewhare, N. and Krishnan, A. (2024)
+### Sequence-level vocal convergence in common marmosets {#marmosets}
 
-**Individual-specific associations between warble song notes and body movements in budgerigar courtship displays.**  
-*Biology Open*, 13(10): bio060497.\
-[DOI](https://doi.org/10.1242/bio.060497) | [Project summary](../projects/budgerigar-multimodal-courtship.qmd) | [First Person interview](https://journals.biologists.com/bio/article/13/10/bio061701/362431/First-person-Nakul-Wewhare)
+::: {.publication-citation}
+**Wewhare, N.**, Burkart, J. M., and Wierucka, K. (2027). *iScience*, 30(1), 118484. Published online 11 December 2026.
+:::
 
-Analysis of 100 courtship bouts tests associations between warble-note types and synchronized body movements, identifying population-level and individual-specific coordination patterns.
+Context
+:   Most studies of vocal convergence ask whether social partners’ calls become acoustically more similar. Can partners also converge in the order in which they produce calls?
+
+Finding
+:   Four months after six adult marmosets formed three pairs, partners’ call sequences had become more similar when each called to individuals outside the pair. There was no clear convergence when partners called to each other, or in the acoustics of individual phee calls in either context.
+
+Significance
+:   Adult marmosets can adjust how they combine existing calls without changing how the calls sound. The audience matters: the clearest evidence of convergence came from exchanges with other individuals.
+
+[Read the article](https://doi.org/10.1016/j.isci.2026.118484) · [2026 preprint on bioRxiv](https://doi.org/10.64898/2026.03.20.713272) · [Study design and analyses](../projects/marmoset-vocal-convergence.qmd)
 :::
 
 ::: {.publication-entry}
-#### Madabhushi, A. J., Wewhare, N., Binwal, P., Agarwal, V., and Krishnan, A. (2023)
+### Individual-specific associations between warble song notes and body movements in budgerigar courtship displays {#courtship}
 
-**Higher-order dialectic variation and syntactic convergence in the complex warble song of budgerigars.**\
-*Journal of Experimental Biology*, 226(20): jeb245678.  
-[DOI](https://doi.org/10.1242/jeb.245678) | [Project summary](../projects/budgerigar-dialectic-convergence.qmd)
+::: {.publication-citation}
+**Wewhare, N.** and Krishnan, A. (2024). *Biology Open*, 13(10), bio060497.
+:::
 
-Longitudinal comparison of two budgerigar colonies identifies colony-associated differences in higher-order warble-song structure and convergence following social contact.
+Context
+:   Male budgerigars sing and move their heads and bodies during courtship. Do particular movements coincide with specific notes in a male’s own song?
+
+Finding
+:   Across 100 courtship bouts, some note–movement associations occurred in all five males, others in a subset, and some in just one male.
+
+Significance
+:   Males differ in how they coordinate the vocal and visual components of a display. Analysing song or movement alone would miss this source of individual variation.
+
+[Read the article](https://doi.org/10.1242/bio.060497) · [Courtship video and analyses](../projects/budgerigar-multimodal-courtship.qmd) · [First Person interview](https://journals.biologists.com/bio/article/13/10/bio061701/362431/First-person-Nakul-Wewhare)
 :::
 
 ::: {.publication-entry}
-#### Wewhare, N. and Pandey, U. (2021)
+### Higher-order dialectic variation and syntactic convergence in the complex warble song of budgerigars {#warble-convergence}
 
-**First record of scavenging by a Checkered keelback, *Fowlea piscator* (Schneider 1799) (Natriciidae) from Western Maharashtra, India.**\
-*Reptiles & Amphibians*, 28(2), 348-349.  
-[DOI](https://doi.org/10.17161/randa.v28i2.15638)
+::: {.publication-citation}
+Madabhushi, A. J., **Wewhare, N.**, Binwal, P., Agarwal, V., and Krishnan, A. (2023). *Journal of Experimental Biology*, 226(20), jeb245678.
+:::
+
+Context
+:   Vocal dialects often distinguish groups by the sound of individual calls. Can the order and repetition of notes in a song also distinguish colonies?
+
+Finding
+:   In 340 warbles from five males, patterns of note repetition differed between two colonies. After the colonies merged, these patterns converged and the original difference was no longer detectable.
+
+Significance
+:   A dialect can emerge in the organisation of a song. Adult birds can change this aspect of their song when their social group changes.
+
+[Read the article](https://doi.org/10.1242/jeb.245678) · [Colony-merger experiment](../projects/budgerigar-dialectic-convergence.qmd)
+:::
+
+::: {.publication-entry}
+### First record of scavenging by a Checkered keelback, *Fowlea piscator* (Schneider 1799) (Natriciidae) from Western Maharashtra, India {#keelback}
+
+::: {.publication-citation}
+**Wewhare, N.** and Pandey, U. (2021). *Reptiles & Amphibians*, 28(2), 348–349.
+:::
+
+Context
+:   Finding a frog in a snake’s stomach rarely tells us whether the snake caught it alive or scavenged it.
+
+Finding
+:   At the edge of a road in Pali Khurd, Maharashtra, a checkered keelback attempted to swallow a frog killed by a vehicle.
+
+Significance
+:   This direct observation documents scavenging in the species and identifies roadkill as a potential food source for these snakes.
+
+[Read the natural history note](https://doi.org/10.17161/randa.v28i2.15638)
 :::
 :::
 
 ## Preprints
 
-The manuscripts in this section have not yet been peer reviewed.
+::: {.publication-stack}
+::: {.publication-entry}
+### Vocal sequences of diverse parrots suggest an important role for note repetition {#parrot-sequences}
+
+::: {.publication-citation}
+Dhati, A. M., **Wewhare, N.**, Devasthale, N. S., Sundar, S., Parulekar, N., and Krishnan, A. (2025). *bioRxiv*. Manuscript submitted.
+:::
+
+Context
+:   Parrots learn a wide variety of sounds. Do different species share rules for arranging those sounds into sequences?
+
+Finding
+:   Across 1,268 sequences from six species, parrots frequently repeated notes. Models of repetition and models of transitions between note types each reproduced different features of the recorded sequences.
+
+Significance
+:   How long a bird repeats a note and which note it switches to capture distinct aspects of sequence structure. Accounting for both gives us a way to compare species with very different repertoires.
+
+[Read the preprint](https://doi.org/10.1101/2025.10.24.684295) · [Sequence models and comparisons](../projects/parrot-vocal-sequences.qmd)
+:::
+
+::: {.publication-entry}
+### Sight, smell and more: What cues do free-ranging dogs use for decision-making while scavenging? {#dogs}
+
+::: {.publication-citation}
+Sarkar, R., Pal, T. S., Maji, S., Nandi, S., Lahiri, A., Basumatary, A. K., GP, A., **Wewhare, N.**, Jahan, N., Jakhete, S., Bandyopadhyay, S., Adhikary, R., Paul, T., Majumdar, S., and Bhadra, A. (2025). *arXiv*, 2512.00058.
+:::
+
+Context
+:   When sight and smell point to different food choices, which cue do free-ranging dogs follow?
+
+Finding
+:   Dogs showed a modest preference for olfactory over visual cues in some trials. Their choices were less consistent when the alternatives were harder to distinguish.
+
+Significance
+:   The experiments suggest that scavenging dogs adjust how much they rely on each sense according to the choices available, rather than consistently favouring smell.
+
+[Read the preprint](https://doi.org/10.48550/arXiv.2512.00058) · [Field experiments](../projects/free-ranging-dog-decision-making.qmd)
+:::
+:::
+
+## Research in progress {#manuscripts-and-analyses-in-progress}
 
 ::: {.publication-stack}
 ::: {.publication-entry}
-#### Wewhare, N., Burkart, J. M., and Wierucka, K. (2026)
+### Vocal matching and the initiation of vampire-bat exchanges {#vampire-bat-matching}
 
-**Sequence-level vocal convergence in common marmosets.**\
-*bioRxiv*.\
-[Preprint](https://doi.org/10.64898/2026.03.20.713272) | [Project summary](../projects/marmoset-vocal-convergence.qmd)
+::: {.publication-citation}
+**Wewhare, N.** Unpublished PhD research. Analysis in progress.
+:::
 
-The preprint tests audience-dependent changes in sequence structure and individual phee-call acoustics following pair formation. The manuscript is currently in revision.
+Context
+:   In a dark roost, several bats can hear the same call. How does a caller direct an exchange to one particular groupmate?
+
+Preliminary finding
+:   In recordings of more than 140,000 calls from 17 bats in Panama, a bat was more likely to reply when a groupmate’s call resembled its own recent calls. This association was strongest at the start of a calling bout.
+
+Significance
+:   Rapid vocal matching could help a bat address a particular partner. The next question is whether matching that bat’s call selectively increases its probability of replying.
+
+[Recordings and preliminary results](../projects/vampire-bat-vocal-matching.qmd) · [Vocal matching hypothesis](../research/themes/vocal-matching/)
 :::
 
 ::: {.publication-entry}
-#### Sarkar, R., Pal, T. S., Maji, S., Nandi, S., Lahiri, A., Basumatary, A. K., GP, A., Wewhare, N., Jahan, N., Jakhete, S., Bandyopadhyay, S., Adhikary, R., Paul, T., Majumdar, S., and Bhadra, A. (2025)
+### Vocal learning mediates aggressive interactions in budgerigars {#budgerigar-competition}
 
-**Sight, smell and more: What cues do free-ranging dogs use for decision-making while scavenging?**\
-*arXiv*, 2512.00058.\
-[Preprint](https://doi.org/10.48550/arXiv.2512.00058) | [Project summary](../projects/free-ranging-dog-decision-making.qmd)
-
-Field choice experiments evaluate how free-ranging dogs integrate visual and olfactory information across alternative food-choice conditions.
+::: {.publication-citation}
+**Wewhare, N.** and Krishnan, A. Unpublished manuscript in final preparation.
 :::
 
-::: {.publication-entry}
-#### Dhati, A. M., Wewhare, N., Devasthale, N. S., Sundar, S., Parulekar, N., and Krishnan, A. (2025)
+Context
+:   Does the similarity of two males’ learned vocalizations reflect how often they compete with one another?
 
-**Vocal sequences of diverse parrots suggest an important role for note repetition.**  
-*bioRxiv*.  
-[Preprint](https://doi.org/10.1101/2025.10.24.684295) | [Project summary](../projects/parrot-vocal-sequences.qmd)
+Preliminary finding
+:   In one mixed-sex colony, males that interacted aggressively more often had more similar warble syntax and shared more contact-call subtypes.
 
-Across six parrot species, observed sequence metrics are compared with random, Markov, hidden-Markov, and renewal models; results identify prominent note repetition and support contributions from both renewal- and Markov-like processes.
-:::
-:::
+Significance
+:   Competitors can share distinctive features of their vocal repertoires. These observations cannot yet distinguish whether males adjust their calls through competition or whether vocally similar males are more likely to compete.
 
-## Interviews and Profiles
-
-::: {.publication-stack}
-::: {.publication-entry}
-#### Wewhare, N. (2024)
-
-**First person – Nakul Wewhare.**\
-*Biology Open*, 13(10): bio061701.\
-[Interview](https://doi.org/10.1242/bio.061701)
-
-Interview concerning research training in animal communication and the development of the budgerigar multimodal-courtship study.
+[Study design and preliminary results](../projects/budgerigar-competition-vocal-structure.qmd)
 :::
 :::
 
-## Manuscripts and Analyses in Progress
+## Talks and posters {#talks-and-workshops}
 
-These entries are unpublished and should not be cited as completed publications. They document current analytical scope and are explicitly separated from peer-reviewed and preprint outputs.
+### Evidence that vampire bats use vocal matching to address specific group members
 
-::: {.publication-stack}
-::: {.publication-entry}
-#### Wewhare, N. and Krishnan, A. (in preparation)
+Contributed talk at the 20th International Society for Behavioral Ecology Congress, Turin, Italy, 22 July 2026. ISBE travel award recipient.
 
-**Vocal learning mediates aggressive interactions in budgerigars.**<br>
-Unpublished manuscript in final preparation.<br>
-[Project and current results](../projects/budgerigar-competition-vocal-structure.qmd)
+### Individual-specific associations between warble song notes and body movements in budgerigar courtship displays
 
-An observational analysis of associations among male aggression, mutual display, dominance, warble syntax, and learned contact-call repertoires within one mixed-sex colony. Estimates and interpretations may change during manuscript preparation and review.
-:::
+Poster at the 5th Conference of the Indian Society of Evolutionary Biologists, Lucknow University, India, October 2024.
 
-::: {.publication-entry}
-#### Wewhare, N. (analysis in progress)
+### Quantifying syntactic convergence in common marmoset vocal sequences
 
-**Vocal matching and the initiation of vampire-bat exchanges.**<br>
-Unpublished PhD research.<br>
-[Research theme](../research/themes/vocal-matching/) | [Project and visualizations](../projects/vampire-bat-vocal-matching.qmd)
+Contributed talk at *Bioacoustics & AI 101: Making AI Accessible to Everybody*, University of Copenhagen, September 2024. [Watch the recording](https://www.youtube.com/watch?v=bZplC_TDW1M)
 
-Preliminary models from Princeton pair recordings and Panama trio recordings test whether acoustic distance from a potential responder's recent calls predicts response probability within five seconds. Playback and behaviour-linked analyses are ongoing.
-:::
-:::
+## Interview {#interviews-and-profiles}
 
-## Talks and Workshops
+[First person – Nakul Wewhare](https://doi.org/10.1242/bio.061701). **Wewhare, N.** (2024). *Biology Open*, 13(10), bio061701.
 
-- **Evidence that vampire bats use vocal matching to address specific group members**, contributed talk at the *20th International Society for Behavioral Ecology (ISBE)* meeting (Turin, Italy, July 2026; travel-award recipient).
-- **Quantifying syntactic convergence in common marmoset vocal sequences**, contributed talk at *Bioacoustics & AI 101: Making AI Accessible to Everybody* (University of Copenhagen, September 2024). [Recording](https://www.youtube.com/watch?v=bZplC_TDW1M)
-- Poster on budgerigar courtship displays at the *5th Conference of the Indian Society of Evolutionary Biologists* (October 2024).
+An interview about the link between warble song and body movements in budgerigar courtship.

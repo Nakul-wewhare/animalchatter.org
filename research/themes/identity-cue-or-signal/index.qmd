@@ -7,11 +7,7 @@ toc-depth: 2
 ---
 
 ::: {.theme-page-hero}
-::: {.theme-page-hero__number}
-06
-:::
-
-::: {.theme-page-hero__copy}
+::: {.theme-page-hero__copy style="grid-column: 1 / -1;"}
 ::: {.eyebrow}
 Passive cues & active identity signals
 :::
@@ -24,7 +20,7 @@ Machine-learning classifiers can often recover caller identity from acoustic str
 Developing conceptual and empirical programme
 :::
 
-[Last updated 28 August 2026]{.theme-page-hero__updated}
+[Last updated 26 December 2026]{.theme-page-hero__updated}
 :::
 :::
 
@@ -92,7 +88,7 @@ How much of the apparent signature is attributable to morphology, recording cond
 
 An unpublished budgerigar study finds substantial individual structure in warble syntax and within candidate contact-call subtypes, including among males that share repertoire components. Dyads with higher mutual-display rates also produced more acoustically distinct variants within shared subtypes. These associations are compatible with maintenance of individual variants within a socially shared repertoire, but the observational design cannot distinguish active signalling from persistent individual cues.
 
-In the marmoset preprint, sequence structure changed following pair formation in one audience context, whereas individual phee-call acoustics showed no clear convergence. This dissociation motivates separate tests of information at call and sequence levels; receiver experiments are required to determine whether either level is used for recognition of individuals or relationships.
+In our [study of common marmosets](https://doi.org/10.1016/j.isci.2026.118484), partners’ sequences became more similar after pairing only when they called to non-partners. We detected no convergence in the acoustics of individual phee calls in either social context. Playback experiments could test whether listeners use sequence structure to recognize pair affiliation.
 
 ## Proposed evidence-synthesis project
 
@@ -114,6 +110,6 @@ I would be glad to compare notes on datasets that combine individual classificat
 
 ::: {.collaboration-cta__actions}
 [Email me](mailto:nakul@princeton.edu){.btn .btn-primary}
-[All six themes](../../){.btn .btn-outline-primary}
+[PhD research](../../){.btn .btn-outline-primary}
 :::
 :::

@@ -1,412 +1,133 @@
 ---
-pagetitle: "Nakul Wewhare"
-description: "Nakul Wewhare studies how animals communicate with social partners through calls, sequences, vocal learning, and interaction."
+pagetitle: "Nakul Wewhare | Vampire bat communication"
+description: "Nakul Wewhare studies what vampire bat call sequences communicate by combining sound localization, individual behaviour tracking and sequence models at Princeton University."
 page-layout: full
 toc: false
 ---
 
-::: {.home-split-hero}
-::: {.home-split-hero__copy}
-::: {.eyebrow}
-Nakul Wewhare · Animal Chatter
-:::
-
-# Understanding how animals “talk” to each other
-
-I study what animals communicate, how they direct calls to particular partners, how the information available to receivers may change when calls are combined, and how vocal behaviour is learned. My doctoral research uses vampire bats to investigate these questions through field recordings, behavioural experiments, and computational bioacoustics.
-
-::: {.hero-affiliation aria-label="Current academic affiliation"}
-```{=html}
-<a class="hero-affiliation__logo" href="https://eeb.princeton.edu/" aria-label="Princeton University Ecology and Evolutionary Biology">
-  <img src="assets/images/institutions/princeton-university.png"
-       alt="Princeton University logo"
-       width="3840"
-       height="2160">
-</a>
-```
-
-::: {.hero-affiliation__body}
-**PhD student · Ecology & Evolutionary Biology** · [Princeton University EEB](https://eeb.princeton.edu/) · [Carter Lab](https://socialbat.org/) · 2025–present
-:::
-:::
-
-::: {.cta-row}
-[Research programme](research/){.btn .btn-primary .btn-hero}
-[Blog](notes/){.btn .btn-outline-primary}
-[Contact](contact.qmd){.btn .btn-outline-secondary}
-:::
-:::
-
-::: {.home-split-hero__media}
-::: {.home-split-hero__stage}
-```{=html}
-<video id="hero-acoustic-video"
-       class="home-split-hero__video"
-       muted
-       loop
-       playsinline
-       preload="metadata"
-       poster="assets/media/bats/vampire-bat-vocal-matching-poster.jpg"
-       aria-label="Animated LFCC–UMAP trajectories of calls exchanged by three vampire bats."
-       aria-describedby="hero-acoustic-description">
-  <source src="assets/media/bats/vampire-bat-vocal-matching.mp4" type="video/mp4">
-  Your browser does not support embedded video. The explanation below describes the visualization.
-</video>
-
-<button class="hero-video-toggle"
-        type="button"
-        data-hero-video-toggle
-        aria-controls="hero-acoustic-video"
-        aria-pressed="false"
-        hidden>Pause animation</button>
-```
-:::
-
-::: {#hero-acoustic-description .home-split-hero__caption}
-**Vocal trajectories from three interacting bats.** Each coloured trajectory represents one individual's calls in a two-dimensional UMAP projection of LFCC features; the spectrogram panels display the calls currently represented.
-
-Spatial proximity represents similarity in the selected acoustic feature space, not physical proximity between animals. Under a vocal-matching hypothesis, responses should occur nearer to the preceding caller's vocalization than expected under an appropriate null model. This visualization is exploratory and is not itself a statistical test.
-:::
-:::
-:::
-
-::: {.home-question-intro}
-::: {.home-question-intro__copy}
-## From animal conversations to testable questions
-
-“How do animals talk to each other?” is the simple question behind my research. I use *talk* as an accessible shorthand, not as an assumption that animal communication works like human language. The scientific questions are more specific: who produces a signal, who responds, what information the signal carries, how sequences change its interpretation, and what animals can learn from one another.
-
-A longer-term hope is that sufficiently detailed knowledge of another species' communication system might eventually support a limited but meaningful form of interspecies communication. We are not there yet. But biologging, acoustic localization, thermal imaging, behavioural experiments, and computational analysis now let us study vocal exchanges at much finer temporal, spatial, and social scales than was previously possible.
-:::
-
-::: {.home-question-intro__media}
-```{=html}
-<a href="projects/parrot-vocal-sequences.qmd"
-   aria-label="Read about comparative parrot vocal sequences">
-  <img src="assets/images/profile/nakul-wewhare-parrot-fieldwork.jpg"
-       alt="Nakul Wewhare using recording equipment with a parrot perched on his shoulder at a zoo."
-       loading="eager"
-       decoding="async"
-       width="782"
-       height="1042">
-</a>
-```
-:::
-:::
-
-## Six connected research themes
-
-These questions recur across my work on bats, marmosets, parrots, and free-ranging dogs. Each theme page presents the relevant hypotheses, evidence, current limitations, and planned analyses or experiments.
-
-::: {.feature-grid .research-theme-grid}
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-01 · Vocal matching
-:::
-
-### [Vocal matching and exchange initiation](research/themes/vocal-matching/)
-
-I test whether acoustic matching at the onset of a calling bout predicts which vampire bat responds, and whether the pattern is specific to particular call types or interactional contexts.
-:::
-
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-02 · Call combinations
-:::
-
-### [Call combinations and sequence learning](research/themes/call-combinations/)
-
-I examine how call order, repetition, and timing structure vocal sequences, whether combinations predict behavioural context, and whether sequence organization is socially learned.
-:::
-
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-03 · Acoustic spaces
-:::
-
-### [Constructing and validating acoustic spaces](research/themes/acoustic-spaces/)
-
-I compare feature extraction, distance metrics, dimensionality reduction, and validation procedures to determine which biological inferences are robust to the construction of an acoustic space.
-:::
-
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-04 · Statistical structure
-:::
-
-### [Linguistic laws and informative deviations](research/themes/linguistic-laws/)
-
-I use proposed efficiency laws as statistical hypotheses and ask whether systematic deviations identify vocal elements whose redundancy may have a specific communicative function.
-:::
-
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-05 · Sound and behaviour
-:::
-
-### [Mapping bat social calls to behaviour](research/themes/mapping-bat-social-calls/)
-
-Acoustic localization and synchronized video allow calls to be associated with callers, recipients, behavioural events, and the temporal structure of an interaction.
-:::
-
-::: {.feature-card .research-theme-card}
-::: {.eyebrow}
-06 · Vocal identity
-:::
-
-### [Individual identity: cue or signal?](research/themes/identity-cue-or-signal/)
-
-I investigate how to distinguish incidental anatomical cues to caller identity from learned vocal structures that function as identity signals.
-:::
-:::
-
-::: {.cta-row}
-[Research programme and projects](research/){.btn .btn-outline-primary}
-:::
-
-::: {.feature-card .feature-card--project}
-::: {.eyebrow}
-Related computational project · distinct from Theme 3
-:::
-
-### [Contextual embeddings for vocal sequences](projects/contextual-embeddings-vocal-sequences.qmd)
-
-Acoustic spaces describe similarity in signal structure. Contextual embedding models address a different question: whether the distribution of call types across sequences contains information about their functional relationships. I am using simulation to evaluate representation recovery before applying these models to vampire-bat sequences with independent behavioural annotations.
-
-[Methods, simulations, and validation criteria →](projects/contextual-embeddings-vocal-sequences.qmd)
-:::
-
-## Current project
-
-::: {.feature-card .feature-card--project}
-::: {.status-badge .status-badge--active}
-Current PhD work
-:::
-
-### [Vocal matching during vampire-bat exchanges](projects/vampire-bat-vocal-matching.qmd)
-
-Across pair and trio recordings, I am testing whether acoustic similarity predicts response probability near the onset of a calling bout, which call types contribute to the association, and whether playback experiments can distinguish directed addressing from a general response bias. Preliminary results, sample sizes, and inferential limitations are reported on the project page.
-
-[Project methods and preliminary results →](projects/vampire-bat-vocal-matching.qmd)
-:::
-
-## Acoustic representation in practice
-
-::: {.data-centerpiece}
-::: {.data-centerpiece__header}
-## From a continuous acoustic space to candidate call categories
-
-This recording displays a vampire-bat repertoire as a continuous LFCC–UMAP projection and then overlays a provisional categorical annotation. The spectrogram of the selected call remains visible at right.
-:::
-
-::: {.data-centerpiece__stage .data-centerpiece__stage--video}
-```{=html}
-<video class="data-centerpiece__video"
-       controls
-       playsinline
-       preload="metadata"
-       poster="assets/media/bats/vampire-bat-acoustic-repertoire-poster.jpg"
-       aria-label="Vampire-bat calls organized into a continuous acoustic space and exploratory call categories."
-       aria-describedby="repertoire-video-description">
-  <source src="assets/media/bats/vampire-bat-acoustic-repertoire.mp4" type="video/mp4">
-  Your browser does not support embedded video. The caption below describes the visualization.
-</video>
-```
-:::
-
-::: {#repertoire-video-description .data-centerpiece__caption}
-**Interpretation.** Each point is a call represented by LFCC features and projected into two dimensions with UMAP. The colouring changes from caller identity to provisional call-type labels.
-
-**Analytical status.** UMAP is useful for visualizing local structure but does not preserve all pairwise distances or global geometry. The labelled regions are working classifications that require validation against acoustics, observer reliability, behaviour, and out-of-sample data. An interactive version is in development.
-:::
-:::
-
-## The institutions that shaped my science
-
-I am proud to be a Princeton EEB PhD student in the Carter Lab. The way I approach animal behaviour was first shaped by the interdisciplinary BS–MS programme at IISER Pune and by my master's thesis research in the ECEB Lab at JNCASR.
-
-::: {.institution-grid}
-::: {.institution-card .institution-card--current}
-```{=html}
-<a class="institution-card__logo" href="https://eeb.princeton.edu/" aria-label="Princeton University Ecology and Evolutionary Biology">
-  <img src="assets/images/institutions/princeton-university.png"
-       alt="Princeton University logo"
-       loading="lazy"
-       decoding="async"
-       width="3840"
-       height="2160">
-</a>
-```
-
-::: {.institution-card__body}
-[Current]{.institution-card__label}
-
-### [Princeton University](https://eeb.princeton.edu/)
-
-**PhD student · Ecology & Evolutionary Biology.** [Carter Lab](https://socialbat.org/) · advised by [Gerald G. Carter](https://eeb.princeton.edu/people/gerald-g-carter) · 2025–present
-:::
-:::
-
-::: {.institution-card .institution-card--iiser}
-```{=html}
-<a class="institution-card__logo" href="https://www.iiserpune.ac.in/" aria-label="IISER Pune">
-  <img src="assets/images/institutions/iiser-pune.png"
-       alt="IISER Pune logo"
-       loading="lazy"
-       decoding="async"
-       width="1080"
-       height="1080">
-</a>
-```
-
-::: {.institution-card__body}
-[Scientific training]{.institution-card__label}
-
-### [IISER Pune](https://www.iiserpune.ac.in/)
-
-**BS–MS Dual Degree · Biology.** Interdisciplinary undergraduate and master's training · 2020–2025
-:::
-:::
-
-::: {.institution-card .institution-card--jncasr}
-```{=html}
-<a class="institution-card__logo" href="https://www.jncasr.ac.in/" aria-label="Jawaharlal Nehru Centre for Advanced Scientific Research">
-  <img src="assets/images/institutions/jncasr.png"
-       alt="JNCASR logo"
-       loading="lazy"
-       decoding="async"
-       width="200"
-       height="200">
-</a>
-```
-
-::: {.institution-card__body}
-[Master's thesis research]{.institution-card__label}
-
-### [JNCASR](https://www.jncasr.ac.in/)
-
-**[ECEB Lab](https://sites.google.com/view/eceb-lab) · Evolutionary and Organismal Biology Unit.** Budgerigar social networks and vocal learning · 2024–2025
-:::
-:::
-:::
-
-## From the blog
-
-::: {.media-gallery .media-gallery--feature}
-::: {.gallery-item .gallery-item--full .gallery-item--wide}
-```{=html}
-<a href="blog/posts/2026-08-28-panama-field-season/">
-  <img class="gallery-item__media"
-       src="assets/media/panama-2026/gatun-lake-boat-poster.jpg"
-       alt="Sunrise glows above rippling water and forested shores on Gatun Lake near Gamboa."
-       loading="lazy"
-       decoding="async">
-</a>
-```
-
-::: {.gallery-item__caption}
-[Field Note]{.note-chip .note-chip--field}
-
-### [Panama 2026: field recording, caller localization, and acoustic analysis](blog/posts/2026-08-28-panama-field-season/)
-
-An account of the 2026 field season, including recording logistics, caller localization, and the relationship between field context and subsequent acoustic analysis.
-[Gatun Lake, Panama · 2026]{.gallery-item__credit}
-:::
-:::
-:::
-
-::: {.feature-grid}
-::: {.feature-card}
-::: {.note-chip .note-chip--project}
-Project updates
-:::
-
-### Project updates
-
-Dated records of analyses in progress, revisions to working hypotheses, unresolved methodological decisions, and specific questions for feedback.
-:::
-
-::: {.feature-card}
-::: {.note-chip .note-chip--reading}
-Reading syntheses
-:::
-
-### Literature syntheses
-
-Concise syntheses of related studies, methodological disagreements, evidential limitations, and open research questions.
-:::
-:::
-
-::: {.cta-row}
-[Visit the blog](notes/){.btn .btn-primary}
-:::
-
-## Methods and resources
-
-::: {.feature-grid}
-::: {.feature-card}
-### [Open Tools](methods/tools/)
-
-Bioacoustic analysis scripts and workflows with reproducible examples, validation notes, documentation, licensing, and citation guidance.
-:::
-
-::: {.feature-card}
-### [Learning Resources](methods/resources/)
-
-An annotated collection of tutorials, software, practical workflows, and methods papers for bioacoustics and vocal-sequence analysis.
-:::
-:::
-
-## Selected Publications
-
-::: {.publication-stack}
-::: {.publication-entry}
-#### Sequence-level vocal convergence in common marmosets
-
-*bioRxiv* preprint (2026), with Judith M. Burkart and Kaja Wierucka.\
-[Preprint](https://doi.org/10.64898/2026.03.20.713272).
-:::
-
-::: {.publication-entry}
-#### Individual-specific associations between warble song notes and body movements in budgerigar courtship displays
-
-*Biology Open* (2024), with Anand Krishnan.  
-[Paper](https://doi.org/10.1242/bio.060497) and [First Person interview](https://journals.biologists.com/bio/article/13/10/bio061701/362431/First-person-Nakul-Wewhare).
-:::
-
-::: {.publication-entry}
-#### Higher-order dialectic variation and syntactic convergence in the complex warble song of budgerigars
-
-*Journal of Experimental Biology* (2023), with A. J. Madabhushi, P. Binwal, V. Agarwal, and Anand Krishnan.\
-[Paper](https://doi.org/10.1242/jeb.245678).
-:::
-:::
-
-::: {.cta-row}
-[View all publications](publications/){.btn .btn-outline-primary}
-:::
-
-## Site contents
-
-- Research themes, hypotheses, and project-level evidence.
-- Peer-reviewed publications, preprints, and clearly labelled work in progress.
-- Field notes, analysis updates, and literature syntheses.
-- Open methods, reproducible tools, and annotated learning resources.
-- A [current PDF curriculum vitae](cv/Nakul_Wewhare_CV.pdf).
-
-::: {.collaboration-cta}
-::: {.collaboration-cta__content}
-## Want to talk about animal communication?
-
-Send me an email. I am always happy to talk about animal communication, bioacoustics, a dataset, a method, or an idea that is still taking shape. You do not need a formal collaboration proposal—a short note about what caught your interest is plenty.
-:::
-
-::: {.collaboration-cta__actions}
-[Send me an email](mailto:nakul@princeton.edu){.btn .btn-primary}
-[See what I am working on](research/){.btn .btn-outline-primary}
-:::
+::::: {.phd-home}
+:::: {.phd-lead}
+::: {.phd-intro}
+[Nakul Wewhare](about/){.phd-name}
+
+PhD student in Ecology and Evolutionary Biology\
+[Carter Lab](https://socialbat.org/) · Princeton University
+
+# What do vampire bats communicate through vocal sequences?
 :::
 
 ```{=html}
-<script src="assets/js/media-controls.js" defer></script>
+<figure class="phd-film">
+  <video width="1280" height="720" id="hero-acoustic-video" muted loop playsinline preload="metadata" controls
+         poster="assets/media/bats/caller-tracks-poster.jpg" aria-label="Four individually tracked vampire bats and synchronized spectrograms" aria-describedby="caller-caption">
+    <source src="assets/media/bats/caller-tracks.mp4" type="video/mp4">
+  </video>
+  <figcaption id="caller-caption" class="tracking-key">
+    <span class="key-masks">Each bat keeps its own <strong>coloured mask and ID</strong> as it moves, so I can follow the same individual across frames.</span>
+    <span class="key-source">The <strong>small white circle</strong> marks where the microphone array estimates the sound originated.</span>
+    <span class="key-calls"><strong>Matching boxes</strong> link calls to their likely callers. The white line in the middle spectrogram marks the current video frame. Video at ¼ speed.</span>
+  </figcaption>
+</figure>
 ```
+
+::: {.phd-summary}
+One of the remarkable features of human language is our ability to combine a limited repertoire of sounds into an enormous diversity of meaningful sequences.
+
+Many animals also produce complex vocal sequences. While we are increasingly good at describing their structure, we know remarkably little about what these sequences communicate beyond their individual components.
+
+**My PhD research investigates how vampire bats combine vocalizations, how these combinations acquire their function, and whether individuals learn to use them through social interactions.**
+
+[PhD research →](research/){.phd-link} [Publications](publications/){.phd-link}
+:::
+::::
+
+:::: {.phd-system}
+## Why vampire bats?
+
+::: {.phd-system-copy}
+Vampire bats develop long-term cooperative relationships involving social grooming and food sharing. These relationships can emerge between previously unfamiliar individuals and persist for years.
+
+This provides a unique opportunity to study how communication develops alongside social relationships. Do bats develop shared vocal conventions as they become social partners? Can adults [learn new ways of combining calls](projects/vampire-bat-sequence-learning.qmd) when they join unfamiliar groups?
+:::
+
+```{=html}
+<div class="behaviour-pair home-clips">
+  <figure class="phd-film">
+    <video controls playsinline preload="none" width="1280" height="720" poster="assets/media/bats/food-sharing-poster.jpg"
+           aria-label="Vampire bats during food sharing" aria-describedby="food-caption behaviour-key">
+      <source src="assets/media/bats/food-sharing.mp4" type="video/mp4">
+    </video>
+    <figcaption id="food-caption"><strong>Food sharing</strong>Watch the bats clustered at the upper left. A short series of calls appears about halfway through the clip.</figcaption>
+  </figure>
+  <figure class="phd-film">
+    <video controls playsinline preload="none" width="1280" height="720" poster="assets/media/bats/aggression-poster.jpg"
+           aria-label="Vampire bats during an aggressive encounter" aria-describedby="aggression-caption behaviour-key">
+      <source src="assets/media/bats/aggression.mp4" type="video/mp4">
+    </video>
+    <figcaption id="aggression-caption"><strong>Aggressive encounter</strong>Watch the two bats at the lower right. The closely spaced vertical bands in the spectrogram show rapid bouts of calling.</figcaption>
+  </figure>
+</div>
+<p class="behaviour-key" id="behaviour-key">Each clip shows five seconds of behaviour. Video and sound play at ¼ speed, lowering the pitch of the calls. As above, the colours identify individual bats within each clip and the white circle marks the estimated sound source.</p>
+```
+::::
+
+:::: {.phd-system}
+## Understanding vocalizations in their social context
+
+::: {.phd-system-copy}
+Imagine that a particular vocal sequence consistently precedes food sharing. Does it constitute a request for food? Or does it simply reflect an interaction already underway?
+
+Understanding the function of a vocalization requires understanding the circumstances in which it is produced, the behavioural states of the sender and receiver, and how their subsequent behaviour changes.
+
+I combine [acoustic localization, individual identification and automated behavioural tracking](research/themes/mapping-bat-social-calls/#identifying-the-caller) to reconstruct these interactions at the level of individual calls.
+:::
+
+```{=html}
+<div class="tracking-pair home-clips">
+  <figure class="phd-film">
+    <video controls muted loop playsinline preload="none" width="600" height="842" poster="assets/media/bats/sound-localization-poster.jpg"
+           aria-label="Sound camera locating a call among vampire bats" aria-describedby="source-caption">
+      <source src="assets/media/bats/sound-localization.mp4" type="video/mp4">
+    </video>
+    <figcaption id="source-caption"><strong>Locating the caller</strong>The small cyan circle marks the estimated sound source. The vertical line in the spectrogram marks the same moment in the video.</figcaption>
+  </figure>
+  <figure class="phd-film">
+    <video controls muted loop playsinline preload="none" width="1080" height="718" poster="assets/media/bats/head-direction-poster.jpg"
+           aria-label="Tracking the posture and head direction of three vampire bats" aria-describedby="pose-caption">
+      <source src="assets/media/bats/head-direction.mp4" type="video/mp4">
+    </video>
+    <figcaption id="pose-caption"><strong>Tracking posture and head direction</strong>Each coloured skeleton connects up to nine body landmarks. The close-ups on the right follow each bat’s body and head. A triangle connects three head landmarks, and a white arrow shows the estimated direction the bat is facing.</figcaption>
+  </figure>
+</div>
+<script src="assets/js/media-controls.js"></script>
+```
+::::
+
+:::: {.phd-system}
+## Can language models help us understand animal communication?
+
+::: {.phd-system-copy}
+The computational advances underlying modern AI allow us to identify complex dependencies across long sequences.
+
+I am particularly interested in whether information about an upcoming social interaction is distributed across multiple calls, whether recurring call combinations form larger hierarchical units, and whether models such as long short-term memory networks (LSTMs) can capture these relationships.
+:::
+
+```{=html}
+<figure class="dataset-figure home-repertoire">
+  <a href="assets/images/plots/vampire-bat-panama-repertoire.png" aria-label="Enlarge the figure showing the vampire bat repertoire and call sequences">
+    <img src="assets/images/plots/vampire-bat-panama-repertoire.png" width="2825" height="1653"
+         alt="Acoustic map of calls from Panama alongside a flow diagram showing which call types follow one another." loading="lazy" decoding="async">
+  </a>
+  <figcaption><strong>Vampire bat calls recorded in Panama.</strong> In A, each point is a call. Calls that sound similar lie close together. In B, the ribbons trace the first three positions in a sequence. Wider ribbons indicate more frequent transitions. <a href="assets/images/plots/vampire-bat-panama-repertoire.png">View full size</a></figcaption>
+</figure>
+```
+
+::: {.phd-conclusion}
+**But predicting behaviour and understanding communication are fundamentally different problems.**
+
+By combining large-scale acoustic recordings with detailed behavioural observations, I hope to establish when sequence models can generate biologically meaningful hypotheses about what animals communicate.
+
+[Call combinations in Panama →](research/themes/call-combinations/){.phd-link} [Predicting behaviour from vocal sequences →](projects/contextual-embeddings-vocal-sequences.qmd){.phd-link}
+:::
+::::
+:::::
